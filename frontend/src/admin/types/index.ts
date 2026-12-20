@@ -81,6 +81,7 @@ export interface Project {
   featuresEn?: string[];
   technologies: Technology[] | string[];
   images: ProjectImages;
+  additionalLinks?: import("@/projectLinks").ProjectAdditionalLink[];
   projectUrl?: string;
   clientName?: string;
   clientNameEn?: string;

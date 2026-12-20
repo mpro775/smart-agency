@@ -86,6 +86,101 @@ test('invalid input, SEO, translations, duplicate inputs and missing links', () 
   assert.equal(plan(fixtures(), [data[4], data[4]]).changes.length, 0);
   assert.equal(plan([[], [], []], [data[4]]).rows[0].action, 'CONFLICT');
 });
+test('optional project links in JSON preview and writes', () => {
+  const item = data[4];
+  const link = {
+    type: 'app_store',
+    label: ' تطبيق ',
+    url: 'https://apps.apple.com/app/123',
+  };
+  const preview = (additionalLinks) =>
+    plan(fixtures(), [{ ...item, additionalLinks }]);
+  assert.equal(preview(undefined).changes[0].set.additionalLinks, undefined);
+  const result = preview([link]);
+  assert.deepEqual(result.rows[0].additionalLinks, [
+    { ...link, label: 'تطبيق', order: 1, isActive: true },
+  ]);
+  assert.deepEqual(
+    result.changes[0].set.additionalLinks,
+    result.rows[0].additionalLinks,
+  );
+  assert.equal(preview([link, link]).rows[0].action, 'CONFLICT');
+});
+
+test('project link lifecycle, visibility and projections', async (t) => {
+  const c = await m
+    .createConnection(
+      'mongodb://127.0.0.1:37641/links_' + randomUUID().replaceAll('-', ''),
+      { serverSelectionTimeoutMS: 4000 },
+    )
+    .asPromise();
+  t.after(() => c.close());
+  const model = c.model('Project', ProjectSchema);
+  c.model('Technology', TechnologySchema);
+  const service = new ProjectsService(
+    model,
+    c.model('ProjectCategory', ProjectCategorySchema),
+  );
+  const primary = 'https://example.org/';
+  const base = {
+    ...data[0].content,
+    slug: 'links',
+    isPublished: true,
+    isFeatured: true,
+  };
+  const links = ['google_play', 'google_play', 'app_store', 'app_store'].map(
+    (type, i) => ({
+      type,
+      label: 'تطبيق ' + i,
+      url: 'https://example.org/app?id=' + i,
+      order: 4 - i,
+      isActive: i !== 1,
+    }),
+  );
+  const doc = await service.create({ ...base, additionalLinks: links });
+  const id = String(doc._id);
+  const read = async () => (await service.findPublicById(id)).additionalLinks;
+  assert.deepEqual(
+    (await read()).map((l) => l.order),
+    [1, 2, 4],
+  );
+  assert.deepEqual(
+    (await service.findBySlug(base.slug)).additionalLinks,
+    await read(),
+  );
+  assert.equal((await service.findOne(id)).additionalLinks.length, 4);
+  assert.equal(
+    (await service.findFeatured())[0].toObject().additionalLinks,
+    undefined,
+  );
+  assert.equal((await service.findAll({})).items[0].additionalLinks, undefined);
+  await assert.rejects(service.update(id, { projectUrl: links[0].url }), {
+    status: 400,
+  });
+  await service.update(id, { projectUrl: primary });
+  await assert.rejects(
+    service.update(id, { additionalLinks: [{ ...links[0], url: primary }] }),
+    { status: 400 },
+  );
+  await service.update(id, { additionalLinks: links.slice(0, 2) });
+  await service.update(id, { year: '2026' });
+  assert.deepEqual(await read(), [links[0]]);
+  links[1].isActive = true;
+  links[1].label = 'تعديل';
+  await service.update(id, { additionalLinks: links.slice(0, 2) });
+  assert.deepEqual(await read(), [links[1], links[0]]);
+  await service.update(id, { additionalLinks: [links[1]], projectUrl: null });
+  assert.deepEqual(await read(), [links[1]]);
+  assert.equal((await service.findOne(id)).projectUrl, undefined);
+  await service.update(id, { additionalLinks: [], projectUrl: primary });
+  assert.deepEqual(await read(), []);
+  await model.collection.updateOne(
+    { _id: doc._id },
+    { $unset: { additionalLinks: 1 } },
+  );
+  assert.deepEqual(await read(), []);
+});
+
 test('standalone MongoDB import, API reads, conflict guards and recovery', async (t) => {
   // Deliberately independent of MONGODB_URI. Use a fresh namespace for every test.
   const c = await m

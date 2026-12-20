@@ -37,6 +37,7 @@ export interface CreateProjectDto {
   featuresEn?: string[];
   technologies?: string[];
   images?: { cover?: string; gallery?: string[] };
+  additionalLinks?: import("@/projectLinks").ProjectAdditionalLink[];
   projectUrl?: string | null;
   clientName?: string;
   clientNameEn?: string;

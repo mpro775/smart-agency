@@ -28,6 +28,9 @@ import { toast } from "sonner";
 import { slugify } from "../../utils/format";
 import type { Technology, ProjectResult, ProjectStat } from "../../types";
 
+import ProjectLinksEditor from "./ProjectLinksEditor";
+import { linkKeys, parseLink } from "@/projectLinks";
+
 const projectSchema = z.object({
   title: z.string().min(1, "العنوان مطلوب"),
   titleEn: z.string().optional(),
@@ -54,6 +57,13 @@ const projectSchema = z.object({
     gallery: z.array(z.string()),
   }),
   projectUrl: z.string().optional(),
+  additionalLinks: z.array(z.object({
+    type: z.enum(linkKeys),
+    label: z.string().trim().min(1, "اسم الرابط بالعربية مطلوب").regex(/^[^<>]+$/, "أدخل نصاً فقط"),
+    labelEn: z.string().trim().regex(/^[^<>]*$/, "أدخل نصاً فقط").optional(),
+    url: z.string().trim().refine(value => !!parseLink(value), "أدخل عنوان HTTP أو HTTPS كاملاً وصحيحاً"),
+    isActive: z.boolean(),
+  })),
   clientName: z.string().optional(),
   clientNameEn: z.string().optional(),
   categoryIds: z.array(z.string()),
@@ -86,9 +96,17 @@ const projectSchema = z.object({
     keywords: z.array(z.string()),
     keywordsEn: z.array(z.string()),
   }),
+}).superRefine(({ projectUrl, additionalLinks }, ctx) => {
+  const seen = new Set([parseLink(projectUrl ?? "")?.href]);
+  additionalLinks.forEach(({ url }, index) => {
+    const key = parseLink(url)?.href;
+    if (!key) return;
+    if (seen.has(key)) ctx.addIssue({ code: "custom", path: ["additionalLinks", index, "url"], message: "هذا الرابط مستخدم بالفعل في المشروع" });
+    seen.add(key);
+  });
 });
 
-type ProjectFormData = z.infer<typeof projectSchema>;
+export type ProjectFormData = z.infer<typeof projectSchema>;
 
 export default function ProjectForm() {
   const { id } = useParams();
@@ -139,6 +157,7 @@ export default function ProjectForm() {
       technologies: [],
       images: { cover: "", gallery: [] },
       projectUrl: "",
+      additionalLinks: [],
       clientName: "",
       clientNameEn: "",
       categoryIds: [],
@@ -264,6 +283,7 @@ export default function ProjectForm() {
           cover: project.images?.cover ?? "",
           gallery: Array.isArray(project.images?.gallery) ? project.images.gallery : [],
         },
+        additionalLinks: [...(project.additionalLinks ?? [])].sort((a,b) => a.order - b.order),
         projectUrl: project.projectUrl || "",
         clientName: project.clientName || "",
         clientNameEn: project.clientNameEn || "",
@@ -307,6 +327,7 @@ export default function ProjectForm() {
       toast.success(
         isEdit ? "تم تحديث المشروع بنجاح" : "تم إنشاء المشروع بنجاح"
       );
+      queryClient.invalidateQueries({ queryKey: ["project", id] });
       navigate("/admin/projects");
     },
     onError: () => {
@@ -318,6 +339,7 @@ export default function ProjectForm() {
     const projectUrl = data.projectUrl?.trim();
     const payload: CreateProjectDto = {
       ...data,
+      additionalLinks: data.additionalLinks.map((link, i) => ({ ...link, order: i + 1 })),
       features: data.features.map((f) => f.value),
       featuresEn: data.featuresEn.map((f) => f.value),
       projectUrl: isEdit ? (projectUrl || null) : (projectUrl || undefined),
@@ -580,6 +602,7 @@ export default function ProjectForm() {
                     />
                   </div>
                 </div>
+                <ProjectLinksEditor control={control} register={register} setValue={setValue} errors={errors.additionalLinks} />
 
                 <div className="space-y-3">
                   <Label className="text-slate-200" dir="rtl">

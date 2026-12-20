@@ -178,7 +178,6 @@ export default function ProjectDetailsPage() {
         title={project.title}
         heroImage={heroImage}
         projectUrl={project.projectUrl}
-        slug={project.slug}
       />
 
       {/* Grid Content Layout */}

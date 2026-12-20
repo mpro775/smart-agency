@@ -1,3 +1,4 @@
+import ProjectAdditionalLinks from "./ProjectAdditionalLinks";
 import ResponsiveImage from "@/components/ui/ResponsiveImage";
 import { tr } from "@/i18n";
 import { motion } from "framer-motion";
@@ -106,7 +107,7 @@ export default function ProjectHero({
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-col gap-3 flex-shrink-0"
+            className="flex min-w-0 max-w-full flex-col gap-3 flex-shrink-0 empty:hidden"
           >
             {project.projectUrl && (
               <motion.a
@@ -122,6 +123,7 @@ export default function ProjectHero({
                 <ExternalLink className="w-4 h-4 opacity-90 text-white" />
               </motion.a>
             )}
+            <ProjectAdditionalLinks key={project.slug} links={project.additionalLinks} />
           </motion.div>
         </div>
       </div>

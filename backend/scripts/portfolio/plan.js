@@ -14,6 +14,7 @@ const {
   getMissingEnglishFields,
 } = require('../../dist/common/localization/translation-completeness');
 const Project = m.model('PortfolioValidation', ProjectSchema);
+const { normalizeLinks } = require('../../dist/projects/project-links');
 const data = require('./data.json');
 const hash = (x) =>
   createHash('sha256').update(m.mongo.BSON.serialize({ x })).digest('hex');
@@ -112,6 +113,8 @@ function check(doc, update) {
   const errors = validateSync(dto);
   if (errors.length)
     throw Error('DTO: ' + errors.map((e) => e.property).join(','));
+  if (doc.additionalLinks !== undefined)
+    doc.additionalLinks = normalizeLinks(dto.additionalLinks, dto.projectUrl);
   if (new Project(doc).validateSync())
     throw Error('Project schema validation failed');
 }
@@ -177,7 +180,10 @@ function validate(item) {
     )
   )
     throw Error('Unexpected field');
-  check({ ...c, slug, projectUrl }, false);
+  check(
+    { ...c, slug, projectUrl, additionalLinks: item.additionalLinks },
+    false,
+  );
 }
 function plan([projects, technologies, categories], items = data) {
   let order = Math.max(0, ...projects.map((x) => x.sortOrder ?? 0));
@@ -210,6 +216,8 @@ function plan([projects, technologies, categories], items = data) {
         throw Error('Unresolved relationships');
       const { seo, ...fields } = item.content;
       const desired = { ...fields, technologies: t.ids, categoryIds: k.ids };
+      if (item.additionalLinks !== undefined)
+        desired.additionalLinks = item.additionalLinks;
       if (item.projectUrl) desired.projectUrl = item.projectUrl;
       if (!old?.year && item.year) desired.year = item.year;
       const merged = {
@@ -226,6 +234,8 @@ function plan([projects, technologies, categories], items = data) {
         seo: { ...old?.seo, ...seo },
       };
       check(merged, !!old);
+      if (desired.additionalLinks !== undefined)
+        desired.additionalLinks = merged.additionalLinks;
       const set = {};
       if (old) {
         for (const [name, v] of Object.entries(desired))
@@ -241,6 +251,7 @@ function plan([projects, technologies, categories], items = data) {
             : 'UNCHANGED',
         fields: Object.keys(set),
         projectUrl: merged.projectUrl,
+        additionalLinks: merged.additionalLinks ?? [],
         sortOrder: merged.sortOrder,
         published: merged.isPublished,
         featured: merged.isFeatured,

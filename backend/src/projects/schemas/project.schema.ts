@@ -2,6 +2,29 @@ import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { Document, Types } from 'mongoose';
 import { Technology } from '../../technologies/schemas/technology.schema';
 
+import { projectLinkTypes, type ProjectLinkType } from '../project-links';
+
+@Schema({ _id: false })
+export class ProjectAdditionalLink {
+  @Prop({ type: String, required: true, enum: projectLinkTypes })
+  type: ProjectLinkType;
+
+  @Prop({ required: true, trim: true })
+  label: string;
+
+  @Prop({ trim: true })
+  labelEn?: string;
+
+  @Prop({ required: true, trim: true })
+  url: string;
+
+  @Prop({ default: true })
+  isActive: boolean;
+
+  @Prop({ required: true, min: 0 })
+  order: number;
+}
+
 export type ProjectDocument = Project & Document;
 
 @Schema({ _id: false })
@@ -116,6 +139,9 @@ export class Project {
 
   @Prop()
   projectUrl: string;
+
+  @Prop({ type: [ProjectAdditionalLink], default: [] })
+  additionalLinks: ProjectAdditionalLink[];
 
   @Prop()
   clientName: string;

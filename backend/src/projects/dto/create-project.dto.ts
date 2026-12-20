@@ -4,6 +4,7 @@ import {
   IsNotEmpty,
   IsOptional,
   IsArray,
+  IsObject,
   IsBoolean,
   ValidateNested,
   IsUrl,
@@ -12,6 +13,8 @@ import {
   IsNumber,
 } from 'class-validator';
 import { Transform, Type } from 'class-transformer';
+
+import { ProjectLinkDto } from './project-link.dto';
 
 class ProjectResultDto {
   @ApiProperty({ description: 'Result label', example: 'زيادة المبيعات' })
@@ -232,6 +235,14 @@ export class CreateProjectDto {
   @ValidateIf((_, value) => value !== '')
   @IsUrl({}, { message: 'Invalid project URL' })
   projectUrl?: string;
+
+  @ApiPropertyOptional({ type: [ProjectLinkDto] })
+  @ValidateIf((_, value) => value !== undefined)
+  @IsArray()
+  @ValidateNested({ each: true })
+  @IsObject({ each: true })
+  @Type(() => ProjectLinkDto)
+  additionalLinks?: ProjectLinkDto[];
 
   @ApiPropertyOptional({ description: 'Client name', example: 'شركة ريم' })
   @IsOptional()

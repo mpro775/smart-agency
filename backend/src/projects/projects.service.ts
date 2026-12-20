@@ -17,6 +17,15 @@ import { FilterProjectsDto } from './dto/filter-projects.dto';
 import { PaginatedResponseDto } from '../common/dto/pagination.dto';
 import { getMissingEnglishFields } from '../common/localization/translation-completeness';
 
+import { normalizeLinks } from './project-links';
+
+function publicDetails(project: ProjectDocument) {
+  project.additionalLinks = (project.additionalLinks ?? [])
+    .filter((link) => link.isActive === true)
+    .sort((a, b) => a.order - b.order);
+  return project;
+}
+
 @Injectable()
 export class ProjectsService {
   constructor(
@@ -45,6 +54,10 @@ export class ProjectsService {
 
     const project = new this.projectModel({
       ...createProjectDto,
+      additionalLinks: normalizeLinks(
+        createProjectDto.additionalLinks ?? [],
+        createProjectDto.projectUrl,
+      ),
       slug: createProjectDto.slug.toLowerCase(),
     });
     return project.save();
@@ -166,6 +179,7 @@ export class ProjectsService {
       )
       .populate('categoryIds')
       .sort({ featuredOrder: 1, sortOrder: 1, createdAt: -1 })
+      .select('-additionalLinks')
       .limit(6)
       .exec();
   }
@@ -179,7 +193,7 @@ export class ProjectsService {
       )
       .populate('categoryIds')
       .select(
-        'title titleEn slug summary summaryEn challenge challengeEn solution solutionEn results features featuresEn images technologies clientName clientNameEn clientLogo categoryIds industry industryEn duration durationEn year videoUrl stats projectUrl isFeatured seo',
+        'title titleEn slug summary summaryEn challenge challengeEn solution solutionEn results features featuresEn images technologies clientName clientNameEn clientLogo categoryIds industry industryEn duration durationEn year videoUrl stats projectUrl additionalLinks isFeatured seo',
       )
       .lean()
       .exec()) as ProjectDocument | null;
@@ -188,7 +202,7 @@ export class ProjectsService {
       throw new NotFoundException('Project not found');
     }
 
-    return project;
+    return publicDetails(project);
   }
 
   async findOne(id: string): Promise<ProjectDocument> {
@@ -217,7 +231,7 @@ export class ProjectsService {
       )
       .populate('categoryIds')
       .select(
-        'title titleEn slug summary summaryEn challenge challengeEn solution solutionEn results features featuresEn images technologies clientName clientNameEn clientLogo categoryIds industry industryEn duration durationEn year videoUrl stats projectUrl isFeatured seo',
+        'title titleEn slug summary summaryEn challenge challengeEn solution solutionEn results features featuresEn images technologies clientName clientNameEn clientLogo categoryIds industry industryEn duration durationEn year videoUrl stats projectUrl additionalLinks isFeatured seo',
       )
       .lean()
       .exec()) as ProjectDocument | null;
@@ -226,7 +240,7 @@ export class ProjectsService {
       throw new NotFoundException('Project not found');
     }
 
-    return project;
+    return publicDetails(project);
   }
 
   async update(
@@ -287,6 +301,17 @@ export class ProjectsService {
       } else {
         updatePayload.projectUrl = normalizedUrl;
       }
+    }
+
+    if (updateProjectDto.additionalLinks !== undefined || hasProjectUrl) {
+      const links = normalizeLinks(
+        updateProjectDto.additionalLinks === undefined
+          ? (currentProject.additionalLinks ?? [])
+          : updateProjectDto.additionalLinks,
+        hasProjectUrl ? updateProjectDto.projectUrl : currentProject.projectUrl,
+      );
+      if (updateProjectDto.additionalLinks !== undefined)
+        updatePayload.additionalLinks = links;
     }
 
     const finalUpdatePayload =
