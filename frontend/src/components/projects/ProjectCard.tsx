@@ -1,4 +1,5 @@
 import ResponsiveImage from "@/components/ui/ResponsiveImage";
+import { useLocale } from "@/localization/LocaleLayout";
 import { tr } from "@/i18n";
 import { useRef } from "react";
 import { motion } from "framer-motion";
@@ -51,7 +52,8 @@ export default function ProjectCard({
   const cardRef = useRef<HTMLDivElement>(null);
   const techNames = getTechNames(project.technologies || []);
   const projectImage = getProjectImage(project);
-  const detailUrl = `/projects/${project.slug || project._id}`;
+  const { localePath } = useLocale();
+  const detailUrl = localePath(`/projects/${project.slug || project._id}`);
   const showContent = variant !== "compact";
   const categoryLabels = getCategoryLabels(project);
 
@@ -85,7 +87,7 @@ export default function ProjectCard({
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0 p-4">
-            <h3 className="text-white font-bold text-base line-clamp-1 mb-1">
+            <h3 className="text-white font-bold text-base line-clamp-2 mb-1">
               {project.title}
             </h3>
             {categoryLabels.length > 0 && (
@@ -124,16 +126,15 @@ export default function ProjectCard({
       {/* Top accent */}
       <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[var(--smart-primary)] via-[var(--smart-primary-light)] to-[var(--smart-primary)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20" />
 
-      <div className="flex flex-col sm:flex-row h-full">
-        {/* Image side - fixed width on sm+ screens */}
+      <div className="flex flex-col xl:flex-row h-full">
         <div
-          className="relative sm:w-[45%] overflow-hidden bg-[#f4f8f8] shrink-0"
+          className="relative xl:w-[45%] overflow-hidden bg-[#f4f8f8] shrink-0"
           style={{ minHeight: "200px" }}
         >
           <ResponsiveImage
             src={projectImage}
             alt={project.title}
-            className="w-full h-full object-contain p-5 transition-transform duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover:scale-105"
+            className="aspect-video w-full object-contain p-3 xl:absolute xl:inset-0 xl:h-full transition-transform duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover:scale-105"
             loading="lazy"
           />
 
@@ -153,7 +154,7 @@ export default function ProjectCard({
           )}
 
           {/* Action buttons */}
-          <div className="absolute top-3 right-3 z-20 flex items-center gap-1.5 opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-300">
+          <div className="absolute top-3 right-3 z-20 flex items-center gap-1.5 lg:opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-all duration-300">
             {project.projectUrl && (
               <a
                 href={project.projectUrl}
@@ -173,20 +174,11 @@ export default function ProjectCard({
               <FaSearchPlus className="w-3.5 h-3.5" />
             </Link>
           </div>
-
-          {/* Tags on image */}
-          <div className="absolute bottom-3 left-3 z-10 flex flex-wrap items-center gap-1.5">
-            {categoryLabels.length > 0 && (
-              <span className="inline-block px-2 py-0.5 bg-black/50 backdrop-blur-md text-white text-[10px] font-semibold rounded-md border border-white/15">
-                {categoryLabels.join(" + ")}
-              </span>
-            )}
-          </div>
         </div>
 
         {/* Content side */}
         {showContent && (
-          <div className="sm:w-[55%] p-4 md:p-5 flex flex-col justify-center">
+          <div className="min-w-0 flex-1 p-4 md:p-5 flex flex-col justify-center">
             {/* Meta row */}
             <div className="flex items-center justify-between gap-2 mb-2">
               <div className="flex items-center gap-1.5 flex-wrap">
@@ -213,7 +205,7 @@ export default function ProjectCard({
 
             {/* Title */}
             <Link to={detailUrl} className="block group/title mb-1.5">
-              <h3 className="text-sm md:text-base font-bold text-slate-900 group-hover/title:text-[var(--smart-primary)] transition-colors duration-300 line-clamp-1">
+              <h3 className="text-sm md:text-base font-bold text-slate-900 group-hover/title:text-[var(--smart-primary)] transition-colors duration-300 line-clamp-2">
                 {project.title}
               </h3>
             </Link>
@@ -252,7 +244,7 @@ export default function ProjectCard({
             <div className="mt-auto pt-2 border-t border-slate-100">
               <Link
                 to={detailUrl}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--smart-primary)] hover:text-[var(--smart-primary-dark)] transition-colors"
+                className="inline-flex items-center gap-2 rounded-lg bg-teal-50 px-3 py-2 text-sm font-bold text-teal-800 transition-colors hover:bg-teal-100 focus-visible:ring-2 focus-visible:ring-teal-600"
               >
                 {tr("عرض دراسة الحالة")}
                 <FiArrowLeft className="w-3 h-3 directional-arrow" />

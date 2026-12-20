@@ -8,6 +8,7 @@ import { useLocale } from "@/localization/LocaleLayout";
 export default function Navbar() {
   const { locale, direction, localePath, switchLocale } = useLocale();
   const { pathname } = useLocation();
+  const isProjectList = pathname.replace(/\/$/, "") === localePath("/projects");
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -29,11 +30,11 @@ export default function Navbar() {
 
   return (
     <nav
-      className="fixed top-5 left-1/2 -translate-x-1/2 z-50 w-full max-w-5xl px-4 sm:px-6"
+      className={`${isProjectList ? "absolute" : "fixed"} top-5 left-1/2 -translate-x-1/2 z-50 w-full max-w-5xl px-4 sm:px-6`}
       dir={direction}
     >
       <div
-        className={`relative rounded-full transition-all duration-500 ${
+        className={`relative ${open ? "rounded-3xl" : "rounded-full"} transition-all duration-500 ${
           scrolled
             ? "bg-white/90 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.08)] border border-white/40"
             : "bg-white/80 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.06)] border border-white/50"

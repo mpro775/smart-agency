@@ -3,7 +3,8 @@ import { tr } from "@/i18n";
 import { useRef } from "react";
 import { motion } from "framer-motion";
 import { FiExternalLink, FiArrowLeft } from "react-icons/fi";
-import { FaSearchPlus } from "react-icons/fa";
+import { FileText, Star } from "lucide-react";
+import { useLocale } from "@/localization/LocaleLayout";
 import { Link } from "react-router-dom";
 import type {
   Project,
@@ -45,7 +46,8 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const techNames = getTechNames(project.technologies || []);
   const projectImage = getProjectImage(project);
-  const detailUrl = `/projects/${project.slug || project._id}`;
+  const { localePath } = useLocale();
+  const detailUrl = localePath(`/projects/${project.slug || project._id}`);
   const categoryLabels = getCategoryLabels(project);
 
   const handleMouseMove = (e: React.MouseEvent) => {
@@ -85,81 +87,54 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
       <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[var(--smart-primary)] via-[var(--smart-primary-light)] to-[var(--smart-primary)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 rounded-t-3xl" />
 
       <div className="flex flex-col lg:flex-row">
-        {/* Image side */}
-        <div
-          className="relative lg:w-7/12 overflow-hidden bg-[#f4f8f8] shrink-0"
-          style={{ minHeight: "300px", height: "420px" }}
-        >
-          <ResponsiveImage
-            src={projectImage}
-            alt={project.title}
-            className="w-full h-full object-contain p-6 transition-transform duration-600 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover:scale-[1.03]"
-            loading="lazy"
-          />
-
-          <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
-
-          {project.clientLogo && (
-            <div className="absolute top-5 left-5 z-10">
+        <div className="flex min-w-0 flex-col bg-gradient-to-br from-teal-50 via-slate-50 to-teal-100/60 p-3 sm:p-5 lg:w-[55%]">
+          <div className="mb-3 flex items-center justify-between gap-2 sm:mb-5">
+            <Link
+              to={detailUrl}
+              className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-[var(--smart-primary-dark)] px-3.5 py-2 text-sm font-bold text-white shadow-sm transition-colors hover:bg-teal-900 focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2"
+            >
+              <FileText size={17} aria-hidden />
+              {tr("دراسة حالة")}
+            </Link>
+            {project.clientLogo && (
               <ResponsiveImage
                 src={project.clientLogo}
                 alt={project.clientName || ""}
-                style={{ width: 112, height: 40 }}
-                className="h-10 w-auto object-contain bg-white/90 backdrop-blur-sm rounded-xl px-2.5 py-1.5 shadow-sm border border-white/20"
+                sizes="112px"
+                className="h-10 w-28 max-w-[42%] rounded-xl border border-teal-900/10 bg-white px-2.5 py-1.5 object-contain"
               />
-            </div>
-          )}
-
-          <div className="absolute top-5 right-5 z-10 flex flex-col gap-2">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white/25 backdrop-blur-xl text-white text-sm font-semibold rounded-xl border border-white/30 shadow-sm">
-              <svg
-                className="w-4 h-4"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
-                />
-              </svg>
-              {tr("دراسة حالة")}
-            </span>
-            {categoryLabels.length > 0 && (
-              <span className="inline-block px-3.5 py-1.5 bg-black/45 backdrop-blur-md text-white text-xs font-semibold rounded-xl border border-white/15">
-                {categoryLabels.join(" + ")}
-              </span>
             )}
           </div>
+          <Link
+            to={detailUrl}
+            className="my-auto block overflow-hidden rounded-2xl bg-white shadow-[0_8px_24px_rgba(0,75,75,0.09)] ring-1 ring-teal-900/10 focus-visible:ring-2 focus-visible:ring-teal-600"
+          >
+            <ResponsiveImage
+              src={projectImage}
+              alt={project.title}
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="aspect-video w-full object-contain transition-transform duration-500 motion-safe:hover:scale-[1.025]"
+            />
+          </Link>
         </div>
 
-        {/* Content side */}
-        <div className="lg:w-5/12 p-6 md:p-8 lg:p-10 flex flex-col justify-center">
-          <div className="flex items-center gap-3 mb-4 flex-wrap">
-            {categoryLabels.length > 0 && (
-              <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-[var(--smart-primary)]/[0.07] text-[var(--smart-primary)] text-sm font-semibold rounded-xl border border-[var(--smart-primary)]/15">
-                <span className="w-2 h-2 rounded-full bg-[var(--smart-primary)]" />
-                {categoryLabels.join(" / ")}
-              </span>
-            )}
+        <div className="flex min-w-0 flex-col justify-center p-5 sm:p-7 lg:w-[45%] lg:p-8">
+          <div className="mb-4 flex flex-wrap items-center gap-2">
             {project.isFeatured && (
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-amber-50 text-amber-600 text-sm font-semibold rounded-xl border border-amber-200">
-                <svg
-                  className="w-4 h-4"
-                  viewBox="0 0 20 20"
-                  fill="currentColor"
-                >
-                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                </svg>
+              <span className="inline-flex items-center gap-1.5 rounded-lg bg-amber-50 px-2.5 py-1.5 text-xs font-bold text-amber-800">
+                <Star size={14} fill="currentColor" aria-hidden />
                 {tr("مشروع مميز")}
               </span>
             )}
+            {categoryLabels.map(label => (
+              <span key={label} className="rounded-lg bg-teal-50 px-2.5 py-1.5 text-xs font-semibold text-teal-800">
+                {label}
+              </span>
+            ))}
           </div>
 
           <Link to={detailUrl} className="block group/title mb-3">
-            <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 group-hover/title:text-[var(--smart-primary)] transition-colors duration-300 leading-tight">
+            <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 group-hover/title:text-[var(--smart-primary)] transition-colors duration-300 leading-snug">
               {project.title}
             </h2>
           </Link>
@@ -170,7 +145,7 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
 
           {techNames.length > 0 && (
             <div className="mb-5">
-              <p className="text-xs text-slate-400 font-medium mb-2">
+              <p className="text-xs text-slate-600 font-medium mb-2">
                 {tr("التقنيات المستخدمة")}
               </p>
               <ProjectTechTags technologies={project.technologies} max={4} />
@@ -179,10 +154,10 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
 
           {project.stats && project.stats.length > 0 && (
             <div className="mb-5 p-4 bg-slate-50/80 rounded-xl border border-slate-100/80">
-              <div className="flex flex-wrap gap-6">
+              <div className="flex flex-wrap justify-center gap-3">
                 {project.stats.slice(0, 4).map((stat, i) => (
-                  <div key={i} className="text-center min-w-[50px]">
-                    <span className="block text-xl font-bold text-slate-900">
+                  <div key={i} className="min-w-0 flex-[1_1_4.5rem] text-center [overflow-wrap:anywhere]">
+                    <span className="block text-lg font-bold text-teal-800">
                       {stat.value}
                     </span>
                     <span className="text-xs text-slate-500">{stat.label}</span>
@@ -233,12 +208,11 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3 [&>a]:justify-center max-sm:[&>a]:w-full">
             <Link
               to={detailUrl}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[linear-gradient(135deg,var(--smart-primary),var(--smart-primary-dark))] text-white font-semibold shadow-[0_8px_30px_rgba(0,128,128,0.3)] hover:shadow-[0_12px_40px_rgba(0,128,128,0.4)] transition-all hover:scale-[1.03]"
             >
-              <FaSearchPlus className="w-4 h-4" />
               {tr("عرض دراسة الحالة")}
               <FiArrowLeft className="w-4 h-4 directional-arrow" />
             </Link>

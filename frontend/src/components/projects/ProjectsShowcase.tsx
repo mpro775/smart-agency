@@ -1,5 +1,5 @@
 import { tr } from "@/i18n";
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { FiArrowLeft } from "react-icons/fi";
@@ -25,7 +25,8 @@ export default function ProjectsShowcase({
   initialProjects,
   initialCategories,
 }: ProjectsShowcaseProps) {
-const [selectedCategory, setSelectedCategory] = useState("all");
+  const filterAnchor = useRef<HTMLDivElement>(null);
+  const [selectedCategory, setSelectedCategory] = useState("all");
   const [projects, setProjects] = useState<Project[]>(initialProjects || []);
   const [categories, setCategories] = useState<FilterCategory[]>(
     initialCategories
@@ -79,6 +80,7 @@ const [selectedCategory, setSelectedCategory] = useState("all");
       return;
     }
 
+    let cancelled = false;
     const fetchProjects = async () => {
       try {
         setLoading(true);
@@ -88,16 +90,18 @@ const [selectedCategory, setSelectedCategory] = useState("all");
           categoryIds:
             selectedCategory !== "all" ? [selectedCategory] : undefined,
         });
-        setProjects(response.data);
+        if (!cancelled) setProjects(response.data);
       } catch (err) {
+        if (cancelled) return;
         console.error("Error fetching projects:", err);
         setError(tr("فشل تحميل المشاريع. يرجى المحاولة مرة أخرى."));
       } finally {
-        setLoading(false);
+        if (!cancelled) setLoading(false);
       }
     };
 
     fetchProjects();
+    return () => { cancelled = true; };
   }, [initialProjects, selectedCategory, hasInteracted]);
 
   const { featuredProject, gridProjects } = useMemo(() => {
@@ -127,6 +131,10 @@ const [selectedCategory, setSelectedCategory] = useState("all");
   }, [projects]);
 
   const handleCategorySelect = (value: string) => {
+    const anchor = filterAnchor.current;
+    if (!showViewAllLink && anchor && anchor.getBoundingClientRect().top < 12) {
+      anchor.scrollIntoView({ block: "start", behavior: "instant" });
+    }
     setSelectedCategory(value);
     setHasInteracted(true);
   };
@@ -137,7 +145,13 @@ const [selectedCategory, setSelectedCategory] = useState("all");
   };
 
   return (
-    <SectionShell tone="light" pattern="grid" id="portfolio" withContainer={false}>
+    <SectionShell
+      tone="light"
+      pattern="grid"
+      id="portfolio"
+      withContainer={false}
+      className={showViewAllLink ? undefined : "overflow-clip items-start pt-32 lg:pt-36"}
+    >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -155,12 +169,15 @@ const [selectedCategory, setSelectedCategory] = useState("all");
             {tr("حلول رقمية حقيقية بنيناها لعملاء في قطاعات مختلفة")}</p>
         </motion.div>
 
-        {!loading && !error && projects.length > 0 && (
-          <ProjectStats stats={sectionStats} />
-        )}
+        <div className="min-h-20">
+          {projects.length > 0 && <ProjectStats stats={sectionStats} />}
+        </div>
+
+        <div ref={filterAnchor} className="scroll-mt-3" />
 
         {!categoriesLoading && categories.length > 1 && (
           <ProjectFilters
+            sticky={!showViewAllLink}
             categories={categories}
             selected={selectedCategory}
             onSelect={handleCategorySelect}
@@ -236,10 +253,12 @@ const [selectedCategory, setSelectedCategory] = useState("all");
           <>
             {featuredProject && <FeaturedProject project={featuredProject} />}
 
-            <ProjectBentoGrid
-              projects={gridProjects}
-              onResetFilter={handleResetFilter}
-            />
+            {gridProjects.length > 0 && (
+              <ProjectBentoGrid
+                projects={gridProjects}
+                onResetFilter={handleResetFilter}
+              />
+            )}
 
             {showViewAllLink && (
               <motion.div
