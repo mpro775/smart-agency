@@ -21,6 +21,23 @@ export interface ProjectCategoryOption {
   count?: number;
 }
 
+// Older localized API responses exposed ObjectId as twelve indexed BSON bytes.
+function objectId(value: unknown): string | undefined {
+  if (typeof value === "string") {
+    return /^[a-f0-9]{24}$/i.test(value) ? value : undefined;
+  }
+  if (!value || typeof value !== "object" || !("buffer" in value)) return;
+  const bytes = value.buffer;
+  if (!bytes || typeof bytes !== "object" || Object.keys(bytes).length !== 12) return;
+  let hex = "";
+  for (let index = 0; index < 12; index++) {
+    const byte = (bytes as Record<number, unknown>)[index];
+    if (typeof byte !== "number" || !Number.isInteger(byte) || byte < 0 || byte > 255) return;
+    hex += byte.toString(16).padStart(2, "0");
+  }
+  return hex;
+}
+
 export const publicProjectsService = {
   // Get all published projects with optional filters
   getAll: async (
@@ -92,19 +109,20 @@ export const publicProjectsService = {
   },
 
   getRelatedProjects: async (project: Project): Promise<Project[]> => {
-    const categoryIds = Array.isArray(project.categoryIds)
-      ? project.categoryIds
-          .map((c) => (typeof c === 'object' && c !== null ? (c as { _id: string })._id : c))
-          .filter(Boolean)
-      : [];
-
-    const primaryCategoryId = categoryIds.length > 0 ? categoryIds[0] : undefined;
+    const categories = Array.isArray(project.categoryIds) ? project.categoryIds : [];
+    const primaryCategoryId = categories
+      .map((category) => objectId(typeof category === "string" ? category : category?._id))
+      .find((id) => id !== undefined);
 
     const response = await publicProjectsService.getAll({
       limit: 4,
       categoryIds: primaryCategoryId ? [primaryCategoryId] : undefined,
     });
 
-    return response.data.filter((item) => item._id !== project._id);
+    const currentId = objectId(project._id);
+    return response.data.filter((item) => {
+      const itemId = objectId(item._id);
+      return currentId && itemId ? itemId !== currentId : item.slug !== project.slug;
+    });
   },
 };

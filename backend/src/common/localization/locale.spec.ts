@@ -1,3 +1,4 @@
+import { Types } from 'mongoose';
 import { localizePublicData, resolveLocale } from './locale';
 
 describe('localization', () => {
@@ -29,6 +30,32 @@ describe('localization', () => {
       'ar',
     );
   });
+
+  it.each(['ar', 'en'] as const)(
+    'preserves JSON ObjectIds for projects and their populated categories (%s)',
+    (locale) => {
+      const projectId = new Types.ObjectId();
+      const categoryId = new Types.ObjectId();
+      const data = localizePublicData(
+        {
+          _id: projectId,
+          categoryIds: [{ _id: categoryId, label: 'مواقع', labelEn: 'Web' }],
+          technologies: [categoryId],
+        },
+        locale,
+      );
+      expect(JSON.parse(JSON.stringify(data))).toEqual({
+        _id: projectId.toHexString(),
+        categoryIds: [
+          {
+            _id: categoryId.toHexString(),
+            label: locale === 'ar' ? 'مواقع' : 'Web',
+          },
+        ],
+        technologies: [categoryId.toHexString()],
+      });
+    },
+  );
 
   it('localizes nested content and removes English companion fields', () => {
     const result = localizePublicData(

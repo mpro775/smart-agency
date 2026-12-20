@@ -1,3 +1,5 @@
+import { Types } from 'mongoose';
+
 export const SUPPORTED_LOCALES = ['ar', 'en'] as const;
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number];
 
@@ -50,6 +52,9 @@ function toPlainObject(value: unknown): unknown {
 
 /** Converts Arabic + `*En` CMS records into the stable public response shape. */
 export function localizePublicData<T>(input: T, locale: SupportedLocale): T {
+  // ObjectId is a scalar. Walking its enumerable properties exposes the BSON buffer.
+  if (input instanceof Types.ObjectId) return input;
+
   const plain = toPlainObject(input);
 
   if (Array.isArray(plain)) {

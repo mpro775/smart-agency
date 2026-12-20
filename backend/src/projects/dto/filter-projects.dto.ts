@@ -1,5 +1,11 @@
 import { ApiPropertyOptional } from '@nestjs/swagger';
-import { IsOptional, IsString, IsBoolean, IsMongoId } from 'class-validator';
+import {
+  IsOptional,
+  IsString,
+  IsBoolean,
+  IsMongoId,
+  Matches,
+} from 'class-validator';
 import { Transform } from 'class-transformer';
 import { PaginationDto } from '../../common/dto/pagination.dto';
 
@@ -15,7 +21,9 @@ export class FilterProjectsDto extends PaginationDto {
     description: 'Filter by category IDs (comma-separated or single ID)',
   })
   @IsOptional()
-  @IsString()
+  @Matches(/^[a-f0-9]{24}(?:,[a-f0-9]{24})*$/i, {
+    message: 'categoryIds must contain comma-separated MongoDB ObjectIds',
+  })
   categoryIds?: string;
 
   @ApiPropertyOptional({
