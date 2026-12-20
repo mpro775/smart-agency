@@ -1,4 +1,4 @@
-import React, { lazy, Suspense } from "react";
+import React, { lazy } from "react";
 import ReactDOM from "react-dom/client";
 import {
   BrowserRouter,
@@ -15,7 +15,7 @@ import CustomCursor from "./components/CustomCursor";
 import ScrollToTop from "./components/ScrollToTop";
 import LocaleLayout from "./localization/LocaleLayout";
 import { isLocale, type Locale } from "./i18n";
-import { tr } from "./i18n";
+import RouteBoundary from "./components/RouteBoundary";
 import { QueryProvider } from "./providers/QueryProvider";
 import { MotionConfig } from "framer-motion";
 
@@ -95,13 +95,6 @@ function VerifyRedirect() {
 }
 
 const AdminRoutes = lazy(() => import("./admin/AdminRoutes"));
-function RouteFallback() {
-  return (
-    <div className="min-h-[50vh] flex items-center justify-center text-slate-500">
-      {tr("جاري التحميل...")}
-    </div>
-  );
-}
 
 // Set direction before the first React paint; changing RTL to LTR in an effect
 // can move the entire Hero and its decorative pattern during English startup.
@@ -121,7 +114,7 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
           <CustomCursor />
 
           <ScrollToTop />
-          <Suspense fallback={<RouteFallback />}>
+          <RouteBoundary>
             <Routes>
               {/* Locale-prefixed public routes */}
               {(["ar", "en"] as const).map((locale) => (
@@ -166,7 +159,7 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
 
               <Route path="/admin/*" element={<AdminRoutes />} />
             </Routes>
-          </Suspense>
+          </RouteBoundary>
         </BrowserRouter>
       </QueryProvider>
     </MotionConfig>
