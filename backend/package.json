@@ -20,7 +20,14 @@
     "test:e2e": "jest --config ./test/jest-e2e.json",
     "create-admin": "node scripts/create-admin.js",
     "reset-admin": "node scripts/reset-admin.js",
-    "seed": "node scripts/seeds.js"
+    "seed": "node scripts/seeds.js",
+    "portfolio:validate": "node scripts/portfolio/import.js validate",
+    "portfolio:dry-run": "node scripts/portfolio/import.js dry-run",
+    "portfolio:apply": "node scripts/portfolio/import.js apply",
+    "portfolio:rollback": "node scripts/portfolio/import.js rollback",
+    "portfolio:test": "node --test scripts/portfolio/import.test.js",
+    "portfolio:review": "node scripts/portfolio/import.js review-dry-run",
+    "portfolio:review-apply": "node scripts/portfolio/import.js review-apply"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.744.0",

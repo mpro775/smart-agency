@@ -1,0 +1,762 @@
+[
+  {
+    "slug": "tagadod-omnichannel-commerce-services-platform",
+    "sortOrder": 1,
+    "featuredOrder": 1,
+    "isFeatured": true,
+    "title": "تجدد للتجارة والصيانة",
+    "titleEn": "Tagadod — Shopping & Maintenance",
+    "summary": "يختار العميل منتجات متوفرة في منطقته، ويحسب تكلفة إضاءة الغرفة ويقارن عروض الصيانة. تتزامن الأسعار والكميات مع أونكس.",
+    "summaryEn": "Customers check local stock, estimate room lighting costs and compare maintenance quotes. Prices and stock sync with Onyx.",
+    "clientNameEn": "Tagadod"
+  },
+  {
+    "slug": "wamadat",
+    "sortOrder": 2,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "ومضات للتدريب الإلكتروني",
+    "titleEn": "Wamadat — Online Training",
+    "summary": "يحجز المتدرب برنامجه ويتابع دروسه وواجباته عبر الويب والجوال، ويسجّل فريق التدريب الحضور ويصدر شهادات قابلة للتحقق.",
+    "summaryEn": "Learners book courses and complete lessons and assignments on web and mobile. Staff track attendance and issue verifiable certificates.",
+    "solution": "ربطنا طلب الشراء بسجل التسجيل، ليظهر البرنامج للمتدرّب في حسابه بعد تأكيد الدفع. يعتمد الموقع وتطبيق أندرويد على واجهة برمجية مشتركة تعرض تقدّم المتدرّب ونتائج تقييماته. ويتيح استوديو ومضات للفريق إعداد البرامج والمحاكاة ومراجعتها قبل النشر. تفصل المنصة بيانات كل جهة تدريبية عن بيانات الجهات الأخرى، وتخصّص لوحات لإدارة المنصة والجهة والمدرّب.",
+    "solutionEn": "Smart Agency linked purchases to enrollment so learners gain access after payment confirmation. The website and Android app share progress and assessment results through one API. Wamadat Studio lets teams prepare and review programs and simulations. Each provider’s data is kept separate, with dedicated dashboards for administrators, providers and instructors."
+  },
+  {
+    "slug": "kaleem-store",
+    "sortOrder": 3,
+    "featuredOrder": 2,
+    "isFeatured": true,
+    "title": "كليم ستور لإدارة المتاجر",
+    "titleEn": "Kaleem Store — Multi-Store Commerce",
+    "summary": "ينشئ كل تاجر متجرًا مستقلًا ويدير المخزون والطلبات والتوصيل والعروض، ويتابع فريق المنصة الاشتراكات والفوترة.",
+    "summaryEn": "Merchants run independent stores, manage stock and orders, and configure delivery and promotions. Platform staff handle subscriptions and billing.",
+    "stats": [
+      {
+        "label": "الواجهات الرئيسية",
+        "value": "3",
+        "description": "واجهة متجر العملاء ولوحة التاجر ولوحة إدارة المنصة",
+        "descriptionEn": "Customer storefront, merchant dashboard, and platform administration dashboard",
+        "labelEn": "Primary Interfaces",
+        "valueEn": "3"
+      },
+      {
+        "label": "أدوار تشغيل المتجر",
+        "value": "7",
+        "description": "المالك إضافة إلى ستة أدوار جاهزة لفريق المتجر",
+        "descriptionEn": "Owner plus six preconfigured roles for the store team",
+        "labelEn": "Store Operational Roles",
+        "valueEn": "7"
+      }
+    ],
+    "solution": "ربطنا واجهة التسوق بلوحة مستقلة لكل تاجر لإدارة الكتالوج والمستودعات والطلبات والمدفوعات والتوصيل. يخصّص التاجر قالب متجره ونطاقه ويطلق العروض ويتابع السلال المتروكة. وتدير المنصة اشتراكات المتاجر وفواتيرها مع فصل البيانات والصلاحيات بين التجار.",
+    "solutionEn": "Smart Agency connected each storefront to a merchant dashboard for products, warehouses, orders, payments and delivery. Merchants customize themes and domains, run promotions and follow up on abandoned carts. Platform staff manage subscriptions and billing while keeping each store’s data and permissions separate.",
+    "results": [
+      {
+        "label": "تشغيل متعدد المتاجر",
+        "value": "توفير بنية متعددة المستأجرين تسمح بتشغيل وإدارة متاجر مستقلة مع فصل سياق وبيانات كل متجر.",
+        "labelEn": "Multi-Store Operations",
+        "valueEn": "A multi-tenant architecture that enables independent stores to operate and be managed while isolating each store’s context and data."
+      },
+      {
+        "label": "توحيد دورة التجارة",
+        "value": "جمع الكتالوج والمخزون والمستودعات والطلبات والدفع والتوصيل والعملاء داخل دورة تشغيل مترابطة.",
+        "labelEn": "Unified Commerce Lifecycle",
+        "valueEn": "Combines catalog, inventory, warehouses, orders, payments, delivery, and customers in one connected operating cycle."
+      },
+      {
+        "label": "فصل الصلاحيات",
+        "value": "توفير صلاحيات دقيقة لفريق المتجر مع دور مالك وستة أدوار تشغيلية جاهزة، إضافة إلى RBAC مستقل لمسؤولي المنصة.",
+        "labelEn": "Permission Separation",
+        "valueEn": "Provides granular permissions for store teams with an owner role and six preconfigured operational roles, plus independent RBAC for platform administrators."
+      },
+      {
+        "label": "تخصيص واجهة المتجر",
+        "value": "دعم القوالب والصفحات وSEO والنطاقات المخصصة والمعاينة والنشر وإصدارات القوالب لكل متجر.",
+        "labelEn": "Storefront Customization",
+        "valueEn": "Supports templates, pages, SEO, custom domains, previewing, publishing, and template versions per store."
+      },
+      {
+        "label": "إدارة SaaS مركزية",
+        "value": "إدارة الخطط والاشتراكات والتجارب والكوبونات والإيصالات والفوترة وحالات المتاجر من مستوى المنصة.",
+        "labelEn": "Centralized SaaS Administration",
+        "valueEn": "Manages plans, subscriptions, trials, coupons, receipts, billing, and store states at the platform level."
+      },
+      {
+        "label": "استعادة السلال المتروكة",
+        "labelEn": "Cart recovery",
+        "value": "يستطيع التاجر متابعة السلال التي لم يكتمل شراؤها ضمن أدوات التسويق في متجره.",
+        "valueEn": "Merchants can follow up on incomplete purchases using the store’s marketing tools."
+      }
+    ]
+  },
+  {
+    "slug": "talentgate-sports-academy-platform",
+    "sortOrder": 4,
+    "featuredOrder": 3,
+    "isFeatured": true,
+    "title": "تالينت جيت لأكاديميات كرة القدم",
+    "titleEn": "TalentGate — Football Academies",
+    "summary": "ينظّم المدرب الحصص والمباريات ويقيّم أداء اللاعبين. يرى كل لاعب كيف تتطور مهاراته ويتلقى دروسًا تناسب مركزه.",
+    "summaryEn": "Coaches schedule training and matches and assess performance. Players track their progress and get lessons tailored to their position."
+  },
+  {
+    "slug": "dawamatic-hr-attendance",
+    "sortOrder": 5,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "دواماتيك للحضور والموارد البشرية",
+    "titleEn": "Dawamatic — HR & Attendance",
+    "summary": "يسجّل الموظف حضوره من موقع العمل، ويراجع المدير الورديات والإجازات وتصحيحات الحضور قبل احتساب الرواتب الأساسية.",
+    "summaryEn": "Employees clock in at work. Managers review shifts, leave and attendance corrections before running basic payroll.",
+    "results": [
+      {
+        "label": "توحيد دورة الموظف",
+        "value": "جمع بيانات الموظف والعقد والدوام والطلبات والراتب والعمليات المالية وإنهاء الخدمة داخل دورة تشغيل مركزية واحدة.",
+        "labelEn": "Unified Employee Lifecycle",
+        "valueEn": "Combines employee data, contracts, schedules, requests, payroll, financial operations, and offboarding in one centralized operating cycle."
+      },
+      {
+        "label": "حضور قابل للتحقق والمراجعة",
+        "value": "ربط تسجيل الحضور بالموقع الجغرافي والوردية والجهاز وسياسات المخاطر مع الاحتفاظ بالأحداث والتصحيحات والمراجعات.",
+        "labelEn": "Verifiable and Reviewable Attendance",
+        "valueEn": "Links attendance events to geolocation, shifts, devices, and risk policies while retaining events, corrections, and reviews."
+      },
+      {
+        "label": "فصل البيانات والصلاحيات",
+        "value": "عزل بيانات كل شركة وتطبيق الأدوار ونطاقات الوصول على مستوى الخادم وقاعدة البيانات.",
+        "labelEn": "Data and Permission Isolation",
+        "valueEn": "Isolates each company’s data and applies roles and access scopes at the server and database layers."
+      },
+      {
+        "label": "دورة موافقات موحدة",
+        "value": "معالجة الإجازات والأذونات والعمل الإضافي والطلبات المالية من خلال آلية موافقات مترابطة مع بيانات الموظف.",
+        "labelEn": "Unified Approval Workflow",
+        "valueEn": "Processes leave, permissions, overtime, and financial requests through an approval mechanism connected to employee data."
+      },
+      {
+        "label": "مراجعة الحضور قبل احتساب الراتب",
+        "labelEn": "Attendance review before payroll",
+        "value": "يراجع المدير طلب تصحيح الحضور وسجل الدوام قبل احتساب الراتب الأساسي، ويطّلع الموظف على قسيمته من التطبيق.",
+        "valueEn": "Managers review attendance corrections and time records before calculating basic pay. Employees can view their payslips in the app."
+      },
+      {
+        "label": "قابلية التدقيق",
+        "value": "الاحتفاظ بتاريخ العمليات الحساسة والحضور والتعديلات والحركات المالية والموافقات دون طمس السجل السابق.",
+        "labelEn": "Auditability",
+        "valueEn": "Retains historical records of sensitive operations, attendance, modifications, financial movements, and approvals without obscuring prior history."
+      }
+    ]
+  },
+  {
+    "slug": "maintenance-management-system",
+    "sortOrder": 6,
+    "featuredOrder": 4,
+    "isFeatured": true,
+    "title": "صيانة المرافق الجامعية",
+    "titleEn": "Campus Maintenance",
+    "summary": "يرسل المبلّغ صورة العطل وموقعه، ويوثّق المهندس الإصلاح لاعتماد الاستشاري. ويتابع الفريق الصيانة الوقائية لكل آلة.",
+    "summaryEn": "Staff report faults with photos and locations. Engineers document repairs for consultant approval, and teams schedule preventive maintenance."
+  },
+  {
+    "slug": "nirab-clean",
+    "sortOrder": 7,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "نيراب كلين لخدمات التنظيف",
+    "titleEn": "NIRAB Clean — Cleaning Services",
+    "summary": "يحجز العميل زيارة واحدة أو زيارات متكررة حسب تغطية الفرع وسعته. يوثّق الفني العمل بالصور ويتابع الفرع التحصيل النقدي.",
+    "summaryEn": "Customers book one-time or recurring visits based on branch coverage and availability. Technicians document work with photos, and branches track cash payments.",
+    "featuresEn": [
+      "Browse cleaning options, specify service details and change quantities in the cart.",
+      "Save service addresses and check branch coverage for each one.",
+      "Book a free inspection to estimate cleaning costs by property type.",
+      "Choose a single appointment or schedule recurring visits.",
+      "Configure coverage, services, working hours and capacity for each branch.",
+      "Track booking status and see the technician en route when recent location data is available.",
+      "Document visits with before-and-after photos and verify a completion code when required.",
+      "Review charges and payment status and download issued invoices.",
+      "Record cash collections and reconcile technician balances and handovers.",
+      "File and track booking complaints with photos or documents.",
+      "Filter booking and cash collection reports by branch, period and access rights."
+    ],
+    "features": [
+      "تصفّح خدمات التنظيف واختيار تفاصيل كل خدمة وتعديل الكميات في السلة.",
+      "حفظ عناوين الخدمة والتحقق من تغطية الفروع لكل عنوان.",
+      "حجز معاينة مجانية لتقدير تكلفة التنظيف بحسب نوع العقار.",
+      "اختيار موعد لزيارة واحدة أو جدولة زيارات متكررة.",
+      "إدارة نطاق التغطية والخدمات وساعات العمل والطاقة الاستيعابية لكل فرع.",
+      "متابعة حالة الحجز وعرض موقع الفني في الطريق عند توفر بيانات موقع حديثة.",
+      "توثيق الزيارة بصور قبل التنظيف وبعده والتحقق من رمز الإتمام عند اشتراطه.",
+      "استعراض تفاصيل المبالغ وحالة الدفع وتنزيل الفواتير الصادرة.",
+      "تسجيل التحصيل النقدي ومراجعة عهد الفنيين وعمليات تسليم النقد.",
+      "تقديم شكوى مرتبطة بحجز مع إرفاق الصور أو المستندات ومتابعة حالتها.",
+      "تصفية تقارير الحجوزات والتحصيل حسب الفرع والفترة وصلاحيات المستخدم."
+    ]
+  },
+  {
+    "slug": "tras-phone-b2b-mobile-spare-parts-platform",
+    "sortOrder": 8,
+    "featuredOrder": 5,
+    "isFeatured": true,
+    "title": "تراس فون لتجارة قطع غيار الهواتف",
+    "titleEn": "TRAS Phone — B2B Phone Parts",
+    "summary": "يتحقق التاجر من توافق القطعة مع الهاتف، ويطلبها ويتابع المرتجعات من التطبيق. يدير فريق المتجر التسعير والمخزون والموردين.",
+    "summaryEn": "Retailers check part compatibility, place orders and track returns in the app. Store staff manage pricing, stock and suppliers.",
+    "industry": "التجارة الإلكترونية",
+    "industryEn": "E-commerce",
+    "challenge": "يحتاج تاجر قطع الغيار إلى التأكد من توافق القطعة مع هاتف العميل ومعرفة سعرها وتوافرها قبل الطلب. ويحتاج فريق المتجر إلى متابعة الكميات المحجوزة والتوريد والمرتجعات لكل طلب.",
+    "challengeEn": "Retailers need to check compatibility, price and availability before ordering a part. Store staff need to track stock reservations, purchasing and returns for each order.",
+    "solution": "ربطنا تطبيق التجار بكتالوج يعرض الأجهزة المتوافقة والأسعار حسب حساب التاجر. يدير فريق المتجر المخازن وأوامر الشراء من لوحة واحدة، ويتابع التاجر الطلبات والمرتجعات ويتواصل مع الدعم من التطبيق.",
+    "solutionEn": "Smart Agency connected the mobile app to a catalog showing compatible devices and account-specific pricing. Staff manage warehouses and purchasing in one dashboard. Retailers track orders and returns and contact support in the app.",
+    "features": [
+      "الشراء — إنشاء حساب تجاري ببيانات المتجر والمسؤول والدخول بالبصمة أو التعرّف على الوجه.",
+      "تصفّح الفئات والعلامات والأجهزة والمنتجات المميزة والجديدة والأكثر مبيعًا.",
+      "البحث الفوري بالاقتراحات والإكمال التلقائي والوسوم الشائعة وسجل البحث.",
+      "مراجعة صور القطعة ووصفها وتوافقها وكميتها وتقييماتها وحفظ المفضلة وآخر المشاهدات وتنبيهات التوفر.",
+      "تحديد العنوان على الخريطة وتطبيق القسائم واختيار طريقة الدفع لإتمام الشراء.",
+      "تتبّع الطلب أو تكراره أو إلغاؤه ورفع إيصال التحويل وعرض الفاتورة.",
+      "المخزون — متابعة حركة المستودعات والحجوزات والجرد والتنبيهات وإدارة الموردين وأوامر الشراء.",
+      "إدارة الكتالوج ومستويات التسعير وصلاحيات الموظفين ومراجعة التحليلات وسجل العمليات.",
+      "تبادل بيانات المنتجات عبر Excel وإصدار تقارير وفواتير PDF وحفظ صور المنتجات وفيديوهاتها سحابيًا.",
+      "خدمة العملاء — اختيار القطع المؤهلة للإرجاع وتقديم الطلب ومتابعة حالته.",
+      "عرض رصيد المحفظة والحركات المالية ومستويات الولاء وسجل النقاط وكتابة المراجعات وتعديلها.",
+      "التواصل بالتذاكر والمحادثات الفورية وتخصيص الإشعارات والرجوع إلى الأدلة والأسئلة الشائعة والسياسات.",
+      "التبديل بين العربية والإنجليزية والوضعين الفاتح والداكن مع حفظ البيانات محليًا والتحقق من سلامة الجهاز."
+    ],
+    "featuresEn": [
+      "Shopping — Create a business account with store and contact details and sign in with fingerprint or face recognition.",
+      "Browse categories, brands, devices, featured products, new arrivals and bestsellers.",
+      "Search with suggestions, autocomplete, popular tags and search history.",
+      "Check photos, descriptions, compatibility, quantities and reviews, save favorites, revisit recent items and set stock alerts.",
+      "Pin an address on the map, apply coupons and choose a payment method at checkout.",
+      "Track, reorder or cancel purchases, upload transfer receipts and view invoices.",
+      "Inventory — Track warehouse movements, reservations, counts and alerts and manage suppliers and purchase orders.",
+      "Manage the catalog, price tiers and staff permissions and review analytics and audit logs.",
+      "Exchange product data via Excel, generate PDF reports and invoices and store product photos and videos in the cloud.",
+      "Customer service — Select eligible parts, submit a return and track its status.",
+      "View wallet balances, transactions, loyalty tiers and points history and write or edit reviews.",
+      "Use tickets and live chat, adjust notifications and access guides, FAQs and policies.",
+      "Switch between Arabic and English and light and dark modes, with local storage and device integrity checks."
+    ],
+    "results": [
+      {
+        "label": "التحقق من القطعة",
+        "labelEn": "Part selection",
+        "value": "يرى التاجر الأجهزة المتوافقة مع القطعة وسعرها وتوفرها قبل الإضافة إلى السلة.",
+        "valueEn": "Retailers see compatible devices, price and availability before adding a part to the cart."
+      },
+      {
+        "label": "متابعة المرتجعات",
+        "labelEn": "Return tracking",
+        "value": "يمكن للتاجر اختيار الأصناف المؤهلة ومتابعة طلب الإرجاع من التطبيق.",
+        "valueEn": "Retailers can select eligible items and track returns in the app."
+      },
+      {
+        "label": "إدارة التوريد",
+        "labelEn": "Purchasing",
+        "value": "يراجع الفريق الكميات المحجوزة وأوامر الشراء من لوحة المتجر.",
+        "valueEn": "Staff can review stock reservations and purchase orders in the store dashboard."
+      }
+    ],
+    "seo": {
+      "metaTitle": "تراس فون | تجارة قطع غيار الهواتف",
+      "metaTitleEn": "TRAS Phone | B2B Phone Parts",
+      "metaDescription": "يربط تطبيق تراس فون توافق قطع الغيار بالطلب والمرتجعات، ويتيح لفريق المتجر إدارة مستويات الأسعار والمخزون والموردين.",
+      "metaDescriptionEn": "TRAS Phone connects compatibility checks, orders and returns with a dashboard for price tiers, stock and suppliers.",
+      "keywords": [
+        "تراس فون",
+        "قطع غيار الهواتف",
+        "تطبيق تجار",
+        "توافق القطع",
+        "إدارة المخزون",
+        "المرتجعات"
+      ],
+      "keywordsEn": [
+        "TRAS Phone",
+        "phone spare parts",
+        "B2B ordering app",
+        "parts compatibility",
+        "inventory management",
+        "returns"
+      ]
+    }
+  },
+  {
+    "slug": "ysvs-digital-platform",
+    "sortOrder": 9,
+    "featuredOrder": 6,
+    "isFeatured": true,
+    "title": "الجمعية اليمنية للأوعية الدموية",
+    "titleEn": "Yemeni Vascular Association",
+    "summary": "يسجّل المشاركون في الفعاليات العلمية، وتصدر الجمعية شهادات فردية أو جماعية يمكن التحقق منها برمز QR.",
+    "summaryEn": "Participants register for scientific events. The association issues certificates individually or in batches, and anyone can verify them using a QR code.",
+    "challenge": "توزعت بيانات العضوية والتسجيل في الفعاليات وإصدار الشهادات بين أدوات منفصلة. احتاج الفريق إلى ربط كل مشاركة بسجل صاحبها وإتاحة التحقق من الشهادات للجمهور.",
+    "challengeEn": "Membership records, event registrations and certificates were managed in separate tools. The association needed to link attendance to each participant’s record and let anyone verify a certificate.",
+    "solution": "ربطنا بوابة الأعضاء بنماذج تسجيل تُخصّص لكل فعالية. يستطيع فريق الجمعية إصدار الشهادات دفعة واحدة أو لكل مشارك على حدة، ويمكن التحقق منها بالرقم التسلسلي أو رمز QR.",
+    "solutionEn": "We connected the member portal to event-specific registration forms. Staff can issue certificates individually or in batches. Anyone can verify a certificate using its serial number or QR code.",
+    "seo": {
+      "metaTitle": "الجمعية اليمنية للأوعية الدموية | الفعاليات والشهادات",
+      "metaTitleEn": "Yemeni Vascular Association | Events and Certificates",
+      "metaDescription": "طوّرت سمارت إيجنسي منصة تربط عضوية الجمعية اليمنية للأوعية الدموية بالتسجيل في الفعاليات العلمية وإصدار الشهادات والتحقق منها برمز QR.",
+      "metaDescriptionEn": "Smart Agency connected membership, event registration and QR certificate verification for the Yemeni Vascular Association.",
+      "keywords": [
+        "الجمعية اليمنية للأوعية الدموية",
+        "بوابة الأعضاء",
+        "الفعاليات العلمية",
+        "تسجيل المؤتمرات",
+        "الشهادات الرقمية",
+        "التحقق برمز QR"
+      ],
+      "keywordsEn": [
+        "Yemeni Vascular Association",
+        "member portal",
+        "scientific events",
+        "conference registration",
+        "digital certificates",
+        "QR verification"
+      ]
+    }
+  },
+  {
+    "slug": "qit3ati-spare-parts-compatibility-platformc",
+    "sortOrder": 10,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "قطعتي لتوافق قطع الغيار",
+    "titleEn": "Qit3ati — Parts Compatibility",
+    "summary": "تبحث ورش الصيانة عن طراز الهاتف وتتحقق من القطع المتوافقة معه. ويحدّث الفريق بيانات الأجهزة والقطع من ملفات Excel.",
+    "summaryEn": "Repair shops look up a phone model and check which parts fit. Staff update device and parts records from Excel files.",
+    "challenge": "يحتاج فنّي الصيانة إلى تحديد القطعة التي تناسب طراز الهاتف قبل طلبها. ويحتاج فريق البيانات إلى تحديث روابط التوافق بين الطرازات والقطع عند إضافة أجهزة جديدة.",
+    "challengeEn": "Technicians need to identify which part fits a phone before ordering. Staff need to update compatibility records as new devices enter the catalog.",
+    "solution": "ربطنا طرازات الهواتف بالعلامات التجارية وأنواع القطع في دليل واحد. يبحث الفني عن طراز الهاتف ويختار نوع القطعة، مثل الشاشة، ليرى الخيارات المتوافقة. ويحدّث الفريق الدليل عبر ملفات Excel ويدير حسابات المستخدمين وخطط الاشتراك.",
+    "solutionEn": "We linked phone models, brands and part types in one directory. A technician can look up a phone model and select a part type, such as a screen, to see compatible options. Staff update records from Excel and manage accounts and subscription plans.",
+    "results": [
+      {
+        "label": "التحقق قبل الطلب",
+        "labelEn": "Compatibility check",
+        "value": "يمكن لفني الصيانة البحث عن طراز الهاتف ومعرفة القطع المتوافقة معه قبل اختيار القطعة.",
+        "valueEn": "Technicians can look up a phone model and check which parts fit before ordering."
+      },
+      {
+        "label": "إدارة مركزية للبيانات",
+        "value": "لوحة تحكم متكاملة لتنظيم المستخدمين والخطط والعلامات التجارية والبيانات الأساسية",
+        "labelEn": "Centralized Data Management",
+        "valueEn": "An integrated dashboard for organizing users, plans, brands, and core data"
+      },
+      {
+        "label": "تحديث الدليل",
+        "labelEn": "Directory updates",
+        "value": "يستطيع الفريق استيراد سجلات الأجهزة والقطع من ملفات Excel.",
+        "valueEn": "Staff can import device and part records from Excel files."
+      }
+    ],
+    "stats": [
+      {
+        "label": "طراز هاتف",
+        "value": "+3000",
+        "description": "طرازات الهواتف في الدليل",
+        "labelEn": "Phone Models",
+        "valueEn": "+3000",
+        "descriptionEn": "Phone models in the directory"
+      },
+      {
+        "label": "علامة تجارية",
+        "value": "+20",
+        "description": "العلامات التجارية للهواتف في الدليل",
+        "descriptionEn": "Phone brands in the directory",
+        "labelEn": "Brands",
+        "valueEn": "+20"
+      }
+    ],
+    "features": [
+      "بحث وتحقق من توافق القطع حسب العلامة التجارية وطراز الهاتف ونوع القطعة.",
+      "تحديث بيانات الأجهزة والقطع عبر ملفات Excel بصيغتي XLS وXLSX.",
+      "عرض خطط الاشتراك وتفاصيل الاشتراك الحالي للمستخدم.",
+      "إدارة المستخدمين والخطط والعلامات التجارية وبيانات التوافق من لوحة واحدة.",
+      "فصل صلاحيات الإدارة عن حسابات المستخدمين وتقييد الطلبات المتكررة.",
+      "مراقبة حالة الخدمة وتوفير توثيق تفاعلي للربط مع الأنظمة الأخرى."
+    ],
+    "featuresEn": [
+      "Search and verify compatibility by brand, phone model and part type.",
+      "Update device and part records with XLS and XLSX files.",
+      "View available plans and current subscription details.",
+      "Manage users, plans, brands and compatibility records in one dashboard.",
+      "Separate admin access from user accounts and limit repeated requests.",
+      "Monitor service health and provide interactive documentation for integrations."
+    ],
+    "seo": {
+      "metaTitle": "قطعتي | التحقق من توافق قطع غيار الهواتف",
+      "metaTitleEn": "Qit3ati | Phone Parts Compatibility",
+      "metaDescription": "تتيح قطعتي لورش الصيانة البحث عن طراز الهاتف والتحقق من القطع المتوافقة معه، وتحديث دليل الأجهزة والقطع من ملفات Excel.",
+      "metaDescriptionEn": "Qit3ati lets repair shops look up compatible parts by phone model and update device and part records from Excel."
+    }
+  },
+  {
+    "slug": "al-wosabe-for-trading",
+    "sortOrder": 11,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "الوصابي للإطارات وقطع الغيار",
+    "titleEn": "Al Wosabi — Tires & Spare Parts",
+    "summary": "يحدد التاجر المقاسات والكميات لعدة أصناف في طلب عرض سعر واحد، ويسترجع فريق المبيعات الطلب برقمه المرجعي لمتابعته.",
+    "summaryEn": "Dealers specify sizes and quantities for several items in one quote request. Sales staff use the reference number to retrieve and follow up on it.",
+    "clientNameEn": "Al Wosabi Trading"
+  },
+  {
+    "slug": "gatevia",
+    "sortOrder": 12,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "GATEVIA لدخول السوق السعودي",
+    "titleEn": "GATEVIA — Saudi Market Entry",
+    "summary": "تحدّد الشركة أهدافها من دخول السوق السعودي عبر استبيان، ويتابع المستشار طلبها مع معرفة مصدره وسجل التواصل السابق.",
+    "summaryEn": "Companies outline their Saudi market entry goals in a questionnaire. Consultants review the inquiry source and contact history before following up.",
+    "stats": [
+      {
+        "label": "اللغات الأساسية",
+        "value": "2",
+        "description": "العربية والإنجليزية في الموقع ولوحة الإدارة، مع ضبط اتجاه العرض لكل لغة.",
+        "labelEn": "Core languages",
+        "valueEn": "2",
+        "descriptionEn": "Arabic and English with matching text direction on the site and dashboard."
+      },
+      {
+        "label": "نماذج استقبال الطلبات",
+        "value": "3",
+        "description": "التواصل وطلب الاستشارة وتقييم احتياجات دخول السوق.",
+        "labelEn": "Inquiry forms",
+        "valueEn": "3",
+        "descriptionEn": "Contact, consultation request and market entry needs assessment."
+      }
+    ]
+  },
+  {
+    "slug": "al-marhoumi-rfq-catalog",
+    "sortOrder": 13,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "المرحومي لطلبات عروض الأسعار",
+    "titleEn": "Al-Marhomi — Quote Requests",
+    "summary": "يقارن العميل مواصفات الموديلات، ويضيف كميات كسرية وملاحظات لكل صنف، ثم يتابع حالة طلب عرض السعر برمز تتبع.",
+    "summaryEn": "Customers compare models, enter fractional quantities and notes for each item, and track the quote request with a code.",
+    "solution": "ربطنا الكتالوج العربي والإنجليزي بسلة لعروض الأسعار. يختار العميل الموديل ويدخل الكمية وملاحظات كل صنف. يحفظ النظام تفاصيل البنود عند الإرسال، ويتابع فريق المبيعات الطلب من لوحة تتيح الإسناد وتحديث الحالة وتسجيل التواصل. تدعم اللوحة استيراد البيانات وتصديرها عبر Excel ومعالجة صور المنتجات وإضافة العلامات المائية.",
+    "solutionEn": "We connected a bilingual catalog to a quote basket. Buyers select models and enter quantities and notes for each item. The system saves item details at submission. Sales staff assign requests, update statuses and record communications in a dashboard that also supports Excel imports and exports, image processing and watermarking.",
+    "results": [
+      {
+        "label": "مقارنة الموديلات",
+        "labelEn": "Model comparison",
+        "value": "يقارن العميل مواصفات الموديلات بالعربية أو الإنجليزية قبل اختيار الصنف.",
+        "valueEn": "Buyers can compare model specifications in Arabic or English before selecting an item."
+      },
+      {
+        "label": "تحديد الكميات",
+        "labelEn": "Order quantities",
+        "value": "تقبل السلة كميات كسرية وملاحظات مستقلة لكل بند.",
+        "valueEn": "The basket accepts fractional quantities and separate notes for each item."
+      },
+      {
+        "label": "متابعة طلب عرض السعر",
+        "labelEn": "Quote tracking",
+        "value": "يحصل العميل على رقم طلب ورمز تتبع يتيحان له مراجعة حالة طلبه دون الرجوع إلى فريق المبيعات في كل مرة.",
+        "valueEn": "Customers receive a request number and tracking code so they can check the status of a quote request themselves."
+      },
+      {
+        "label": "إسناد الطلبات",
+        "labelEn": "Request assignment",
+        "value": "يجد الموظف ملاحظات زملائه وسجل التواصل عند استلام الطلب.",
+        "valueEn": "Staff can review prior notes and communication history when assigned a request."
+      },
+      {
+        "label": "توزيع الصلاحيات",
+        "labelEn": "Role permissions",
+        "value": "تحدد الإدارة صلاحيات كل مستخدم حسب مهامه.",
+        "valueEn": "Admins assign permissions according to each team member’s responsibilities."
+      },
+      {
+        "label": "مراجعة التغييرات",
+        "labelEn": "Change history",
+        "value": "يوثّق سجل التدقيق إجراءات الفريق وتغييرات حالة الطلب.",
+        "valueEn": "The audit log records staff actions and changes to request status."
+      }
+    ],
+    "features": [
+      "عرض المنتجات على شكل كتالوج إلكتروني احترافي بدل متجر بيع تقليدي.",
+      "نظام طلب عرض سعر (RFQ) بدل الدفع والشراء المباشر.",
+      "إمكانية إضافة المنتجات إلى السلة مع تحديد الكميات المطلوبة ثم إرسال الطلب.",
+      "هيكل متكامل للفئات: فئات رئيسية + فئات فرعية.",
+      "فلترة المنتجات حسب الفئات والفئات الفرعية.",
+      "دعم المنتج الذي يحتوي على عدة موديلات.",
+      "مواصفات مستقلة لكل موديل من المنتج.",
+      "دعم صور متعددة للمنتجات والموديلات.",
+      "إدارة العلامات التجارية.",
+      "إدارة المواصفات والخصائص الفنية للمنتجات.",
+      "بحث وفلترة متقدمة للوصول للمنتجات بسرعة.",
+      "صفحة تفاصيل متكاملة لكل منتج وموديل.",
+      "واجهة متجر حديثة ومتجاوبة مع الجوال والكمبيوتر.",
+      "لوحة تحكم إدارية متكاملة لإدارة المحتوى والمنتجات.",
+      "إدارة الطلبات وطلبات عروض الأسعار.",
+      "إدارة جهات الاتصال واستفسارات العملاء.",
+      "إدارة شجرة الأقسام والفئات.",
+      "إدارة الوسائط والصور من لوحة التحكم.",
+      "معالجة الصور وإضافة العلامة المائية تلقائيًا.",
+      "الاحتفاظ بالصور الأصلية بصورة منفصلة عن الصور المعالجة.",
+      "نظام إشعارات داخل لوحة التحكم، خصوصًا للطلبات الجديدة.",
+      "إدارة حالات المنتجات مثل مسودة / منشور.",
+      "التحقق من الحقول المطلوبة قبل نشر المنتج مع رسائل أخطاء واضحة.",
+      "سجل عمليات لمتابعة الإجراءات الإدارية.",
+      "قسم تقارير وإحصائيات داخل لوحة التحكم.",
+      "تحسينات SEO احترافية",
+      "ملفات robots.txt و sitemap.xml جاهزة لتحسين الأرشفة.",
+      "تصميم وهوية بصرية موحدة بين المتجر ولوحة التحكم.",
+      "دعم واجهة عربية وتهيئة مناسبة لـ RTL."
+    ],
+    "featuresEn": [
+      "Professional digital product catalog instead of a traditional online retail store.",
+      "Request-for-Quotation (RFQ) system instead of direct payment and purchase.",
+      "Add products to a cart, specify required quantities, and submit the request.",
+      "Integrated category hierarchy: main categories and subcategories.",
+      "Product filtering by category and subcategory.",
+      "Support for products with multiple models.",
+      "Independent specifications for each product model.",
+      "Multiple images for products and models.",
+      "Brand management.",
+      "Product specification and technical-attribute management.",
+      "Advanced search and filtering for fast product discovery.",
+      "Complete detail page for every product and model.",
+      "Modern storefront responsive across mobile and desktop.",
+      "Integrated admin dashboard for content and product management.",
+      "Request and RFQ management.",
+      "Contact and customer-inquiry management.",
+      "Category-tree management.",
+      "Media and image management from the admin dashboard.",
+      "Image processing with automatic watermarking.",
+      "Original images retained separately from processed versions.",
+      "In-dashboard notification system, especially for new requests.",
+      "Product-state management such as Draft / Published.",
+      "Required-field validation before publishing, with clear error messages.",
+      "Audit Log for tracking administrative actions.",
+      "Reports and analytics section inside the admin dashboard.",
+      "Professional SEO enhancements",
+      "robots.txt and sitemap.xml files prepared for better indexing.",
+      "Unified visual identity across the storefront and admin dashboard.",
+      "Arabic interface support with proper RTL preparation."
+    ],
+    "seo": {
+      "metaTitle": "المرحومي | كتالوج المنتجات وطلبات عروض الأسعار",
+      "metaTitleEn": "Al-Marhomi | Product Catalog and Quote Requests",
+      "metaDescription": "يتيح كتالوج المرحومي مقارنة الموديلات وطلب عروض أسعار لكميات كسرية مع ملاحظات لكل صنف، ثم متابعة الطلب برمز تتبع.",
+      "metaDescriptionEn": "Al-Marhomi’s catalog lets buyers compare models, request quotes for fractional quantities, add item notes and track their requests.",
+      "keywords": [
+        "كتالوج المرحومي",
+        "مقارنة الموديلات",
+        "طلب عرض سعر",
+        "كميات كسرية",
+        "تتبع الطلبات"
+      ],
+      "keywordsEn": [
+        "Al-Marhomi catalog",
+        "model comparison",
+        "quote requests",
+        "fractional quantities",
+        "request tracking"
+      ]
+    }
+  },
+  {
+    "slug": "nojoom-telecom",
+    "sortOrder": 14,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "متجر النجوم تليكوم",
+    "titleEn": "Najoom Telecom Store",
+    "summary": "يشتري العميل الإلكترونيات ويختار التوصيل أو الاستلام ويستخدم نقاط الولاء. يتابع المتجر الكميات المحجوزة وتجهيز الطلبات.",
+    "summaryEn": "Customers shop for electronics, redeem loyalty points and choose delivery or pickup. Store staff track reserved stock and fulfill orders.",
+    "features": [
+      "إدارة متكاملة للمنتجات والمتغيرات والتصنيفات والعلامات التجارية والمواصفات",
+      "بحث وفلاتر للكتالوج مع دعم خصائص المنتجات والمتغيرات",
+      "إدارة المخزون والمخازن وحجوزات الكميات وتنبيهات إعادة التوفر",
+      "إتمام الشراء مع اختيار التوصيل أو الاستلام واستخدام القسائم ونقاط الولاء",
+      "إدارة دورة الطلب والتجهيز والتوصيل وإنشاء الطلبات اليدوية",
+      "إدارة طرق الدفع ومراجعة إثباتات الدفع والتحصيل عند الاستلام",
+      "حسابات عملاء تشمل العناوين والطلبات والمفضلة والتقييمات والإشعارات والدعم",
+      "إدارة الكوبونات والعروض المتقدمة وبرنامج الولاء والتسويق بالعمولة",
+      "إدارة السلات المتروكة واستعادتها",
+      "إدارة فريق العمل بصلاحيات وأدوار تشغيلية مختلفة",
+      "لوحات تحليلات وتقارير للمبيعات والعملاء والمخزون والمدفوعات والعمليات",
+      "مركز دعم وإشعارات فورية وWebhooks وربط خارجي"
+    ],
+    "solution": "ربطنا المتجر ثنائي اللغة بلوحة لإدارة المنتجات وخياراتها ومخزون كل مستودع. يختار العميل التوصيل أو الاستلام ويستخدم القسائم ونقاط الولاء عند إتمام الشراء. يحجز النظام الكميات للطلب، ويتابع الفريق الدفع والتجهيز والإشعارات والتقارير حسب صلاحياته.",
+    "solutionEn": "We connected a bilingual store to a dashboard for products, variants and warehouse stock. Shoppers choose delivery or pickup and redeem coupons and loyalty points at checkout. The system reserves stock while staff track payments, fulfillment, alerts and reports according to their roles.",
+    "featuresEn": [
+      "Integrated product, variant, category, brand, and specification management",
+      "Catalog search and filters with support for product and variant attributes",
+      "Inventory, warehouse, quantity-reservation, and back-in-stock alert management",
+      "Shopping cart and checkout supporting delivery, pickup, coupons, and loyalty points",
+      "Order lifecycle, preparation, delivery, and manual-order management",
+      "Payment-method management, payment-proof review, and cash on delivery",
+      "Customer accounts covering addresses, orders, favorites, reviews, notifications, and support",
+      "Coupons, advanced promotions, loyalty program, and affiliate marketing management",
+      "Abandoned-cart management and recovery",
+      "Staff management with different operational roles and permissions",
+      "Analytics and reporting dashboards for sales, customers, inventory, payments, and operations",
+      "Support center, push notifications, webhooks, and external integrations"
+    ]
+  },
+  {
+    "slug": "asas-al-aamaq-website",
+    "sortOrder": 15,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "أساس الأعماق للمقاولات",
+    "titleEn": "Asas Al-Amaq Contracting",
+    "summary": "يستكشف الزائر خدمات هندسة التربة وسند الحفريات عبر مشاريع ميدانية مصنفة، وينشر الفريق الصور وملفات المشاريع بالعربية والإنجليزية.",
+    "summaryEn": "Visitors explore geotechnical and excavation support services through field projects. Staff publish photos and project documents in Arabic and English.",
+    "clientName": "أساس الأعماق"
+  },
+  {
+    "slug": "sunspot-consultancy-website",
+    "sortOrder": 16,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "موقع صن سبوت للاستشارات",
+    "titleEn": "Sunspot Consultancy",
+    "summary": "يستكشف الزائر خدمات أبحاث السوق وذكاء الأعمال في اليمن حسب قطاعه، ويختار الخدمة المطلوبة عند إرسال استفساره.",
+    "summaryEn": "Visitors explore market research and business intelligence services in Yemen by sector and select a service when sending an inquiry.",
+    "stats": [
+      {
+        "label": "الخدمات المعروضة",
+        "value": "7",
+        "description": "خدمات رئيسية معرفة فعليًا داخل المشروع",
+        "descriptionEn": "Core services defined in the project",
+        "labelEn": "Services Presented",
+        "valueEn": "7"
+      },
+      {
+        "label": "القطاعات المستهدفة",
+        "value": "5",
+        "description": "قطاعات تجارية يعرض الموقع خدمات موجهة لها",
+        "descriptionEn": "Business sectors for which the website presents tailored services",
+        "labelEn": "Target Sectors",
+        "valueEn": "5"
+      }
+    ]
+  },
+  {
+    "slug": "mohd-developer-portfolio",
+    "sortOrder": 17,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "Mohd.dev للأعمال والمقالات التقنية",
+    "titleEn": "Mohd.dev — Portfolio & Tech Blog",
+    "summary": "يعرض الموقع المشاريع والشهادات والمقالات التقنية، ويتيح للمحررين مراجعة النسخ وجدولة النشر وإدراج الأكواد والمخططات.",
+    "summaryEn": "The site showcases projects, credentials and technical articles. Editors review revisions, schedule posts and embed code and diagrams.",
+    "stats": [
+      {
+        "label": "واجهات الويب",
+        "value": "2",
+        "description": "واجهة عامة ولوحة إدارة ضمن تطبيق Next.js",
+        "descriptionEn": "Public interface and admin dashboard within a Next.js application",
+        "labelEn": "Web Interfaces",
+        "valueEn": "2"
+      },
+      {
+        "label": "أدوار النظام",
+        "value": "5",
+        "description": "Admin وEditor وPublisher وReviewer وAuthor",
+        "descriptionEn": "Admin, Editor, Publisher, Reviewer, and Author",
+        "labelEn": "System Roles",
+        "valueEn": "5"
+      }
+    ],
+    "challenge": "الحاجة إلى تقديم الهوية المهنية والأعمال والخدمات والخبرة التقنية والمحتوى المعرفي في منصة مركزية قابلة للتحديث، بدل الاعتماد على صفحات معرض أعمال ثابتة أو إدارة أقسام المحتوى بشكل منفصل، مع توفير دورة نشر منظمة وصلاحيات وإدارة وسائط وتواصل من مكان واحد.",
+    "features": [
+      "معرض أعمال باللغة العربية لعرض المشاريع والخدمات والتقنيات والخبرة المهنية",
+      "لوحة إدارة مركزية للمحتوى والوسائط والتواصل",
+      "إدارة الشهادات المهنية والمؤهلات الأكاديمية وصفحات التفاصيل الخاصة بها",
+      "مدونة تقنية متقدمة تعتمد Markdown وتدعم الأكواد والمخططات والجداول والوسائط",
+      "دورة تحرير ومراجعة واعتماد وجدولة ونشر للمقالات مع الحفظ التلقائي والإصدارات",
+      "نظام تسجيل دخول وصلاحيات متعدد الأدوار للمحررين والمديرين",
+      "مكتبة وسائط مرتبطة بـ Cloudflare R2 مع معالجة وتحسين الصور ودعم ملفات PDF",
+      "نظام تواصل مع مكافحة الرسائل المزعجة وCloudflare Turnstile وإشعارات البريد الإلكتروني",
+      "بحث وفلاتر وترتيب وتقسيم صفحات لموارد لوحة الإدارة والمحتوى",
+      "SEO ديناميكي مع Structured Data وSitemap وRobots وRSS",
+      "لوحة إحصائيات لمتابعة المحتوى والمشاهدات ونقرات الروابط والرسائل",
+      "سجل تدقيقي للعمليات والتغييرات الإدارية"
+    ],
+    "solution": "طوّرنا معرض أعمال يجمع المشاريع والخدمات والخبرة والشهادات والمدونة. يحفظ المحرر مسودة المقال مع الأكواد والمخططات، ويراجع الفريق النسخ ويحدّد موعد النشر. تجمع لوحة الإدارة مكتبة الوسائط والرسائل وإعدادات البحث وسجل التفاعل مع صلاحيات منفصلة للفريق.",
+    "solutionEn": "We built a portfolio for projects, services, experience, credentials and technical writing. Editors save drafts with code and diagrams, review revisions and schedule publication. The dashboard combines media, inquiries, search settings and engagement records with role-based permissions.",
+    "seo": {
+      "metaTitle": "Mohd.dev | معرض أعمال ومدونة تقنية",
+      "metaTitleEn": "Mohd.dev | Portfolio and Technical Blog",
+      "metaDescription": "يعرض Mohd.dev المشاريع والشهادات ويتيح لفريق التحرير مراجعة نسخ المقالات التقنية وإدراج الأكواد والمخططات وجدولة النشر.",
+      "metaDescriptionEn": "Mohd.dev combines a project portfolio and credentials with editorial review, code snippets, diagrams and scheduled publishing.",
+      "keywords": [
+        "Mohd.dev",
+        "موقع شخصي للمبرمج",
+        "معرض أعمال مطور برمجيات",
+        "نظام إدارة محتوى",
+        "مدونة تقنية",
+        "Next.js",
+        "NestJS",
+        "MongoDB",
+        "لوحة تحكم",
+        "هندسة البرمجيات"
+      ],
+      "keywordsEn": [
+        "Mohd.dev",
+        "Programmer Personal Website",
+        "Software Developer Portfolio",
+        "Content Management System",
+        "Technical Blog",
+        "Next.js",
+        "NestJS",
+        "MongoDB",
+        "Admin Dashboard",
+        "Software Engineering"
+      ]
+    },
+    "featuresEn": [
+      "Arabic portfolio interface for showcasing projects, services, technologies, and professional experience",
+      "Central admin dashboard for content, media, and communication",
+      "Professional certification and academic qualification management with dedicated detail pages",
+      "Advanced technical blog using Markdown with support for code, diagrams, tables, and media",
+      "Editorial review, approval, scheduling, and publishing workflow with autosave and versioning",
+      "Multi-role authentication and permission system for editors and administrators",
+      "Cloudflare R2-backed media library with image processing and optimization plus PDF support",
+      "Contact system with anti-spam protection, Cloudflare Turnstile, and email notifications",
+      "Search, filtering, sorting, and pagination for admin and content resources",
+      "Dynamic SEO with Structured Data, Sitemap, Robots, and RSS",
+      "Analytics dashboard for content, views, link clicks, and messages",
+      "Audit trail for administrative actions and changes"
+    ]
+  },
+  {
+    "slug": "eman-jameel-portfolio",
+    "sortOrder": 18,
+    "featuredOrder": 0,
+    "isFeatured": false,
+    "title": "معرض أعمال إيمان جميل",
+    "titleEn": "Eman Jameel — Portfolio",
+    "summary": "يستعرض الزائر الأعمال حسب التصنيف ويرسل استفسارًا مرتبطًا بالخدمة المطلوبة. وتدير إيمان المشاريع والمقالات والرسائل من لوحة واحدة.",
+    "summaryEn": "Visitors browse work by category and send service inquiries. Eman manages projects, articles and messages from one dashboard.",
+    "stats": [
+      {
+        "label": "المكونات الرئيسية",
+        "value": "3",
+        "description": "موقع عام ولوحة إدارة وBackend API",
+        "descriptionEn": "Public website, admin dashboard, and Backend API",
+        "labelEn": "Main Components",
+        "valueEn": "3"
+      },
+      {
+        "label": "أقسام الإدارة",
+        "value": "10",
+        "description": "أقسام رئيسية ظاهرة في لوحة الإدارة لإدارة المحتوى والتواصل",
+        "descriptionEn": "Main dashboard sections for content and communication management",
+        "labelEn": "Admin Sections",
+        "valueEn": "10"
+      }
+    ]
+  }
+]

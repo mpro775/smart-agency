@@ -32,6 +32,7 @@ RUN npm ci --only=production
 
 # Copy built application from builder
 COPY --from=builder /app/dist ./dist
+COPY --from=builder /app/scripts/portfolio ./scripts/portfolio
 
 # Expose port
 EXPOSE 3000

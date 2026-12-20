@@ -1,0 +1,1084 @@
+[
+  {
+    "slug": "al-wosabe-for-trading",
+    "existingSlug": "al-wosabe-for-trading",
+    "existingId": "6a7660015698cf91b79ef6f5",
+    "technologyNames": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "NestJS",
+      "Node.js",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "categoryLabels": [
+      "مواقع إلكترونية"
+    ],
+    "projectUrl": "https://alwosabifortrading.com/",
+    "year": "2026",
+    "names": [
+      "الوصابي للتجارة",
+      "Al Wosabi Trading"
+    ],
+    "content": {
+      "title": "الوصابي للإطارات وقطع الغيار",
+      "titleEn": "Al Wosabi — Tires & Spare Parts",
+      "summary": "يحدد التاجر المقاسات والكميات لعدة أصناف في طلب عرض سعر واحد، ويسترجع فريق المبيعات الطلب برقمه المرجعي لمتابعته.",
+      "summaryEn": "Dealers specify sizes and quantities for several items in one quote request. Sales staff use the reference number to retrieve and follow up on it.",
+      "industry": "تجارة الإطارات وقطع غيار الدراجات النارية",
+      "industryEn": "Motorcycle tires and spare parts",
+      "challenge": "قد يتوفر الصنف الواحد بمقاسات ومواصفات مختلفة، فلا يكفي اسمه لتحديد ما يحتاجه التاجر. ويحتاج فريق المبيعات إلى معرفة الخيار والكمية لكل صنف، والرجوع إلى تفاصيل الطلب الأصلية حتى بعد تحديث الكتالوج.",
+      "challengeEn": "A product name alone may refer to several sizes or configurations. Sales staff need the exact variant and quantity for each line, even after the catalog changes.",
+      "solution": "يربط الموقع كل خيار من المنتج بمواصفاته ورقم القطعة عند توفره. يختار التاجر الأصناف والكميات ويرسلها في طلب واحد. يحفظ النظام تفاصيل كل بند كما كانت وقت الإرسال، ويمنح الطلب رقمًا مرجعيًا يستخدمه فريق المبيعات للعثور عليه وتحديث حالته من لوحة الإدارة.",
+      "solutionEn": "Smart Agency linked each variant to its specifications and part number where available. Dealers submit multiple items together. The system records each selection as submitted and gives sales staff a reference number to find the request and update its status.",
+      "features": [
+        "البحث في الكتالوج وتصفية المنتجات حسب الفئة والعلامة التجارية",
+        "عرض خيارات المنتج ومواصفاته وصوره بالعربية والإنجليزية",
+        "سلة لطلب عرض سعر لعدة أصناف مع تحديد الكميات",
+        "البحث عن الطلبات بالرقم المرجعي أو بيانات العميل وتحديث حالتها",
+        "لوحة مؤشرات تعرض توزيع الطلبات حسب الحالة والمنتجات الأكثر طلبًا",
+        "دليل للفروع حسب المدينة مع خريطة تفاعلية وخيار تحديد أقرب فرع بإذن الزائر",
+        "إدارة صفحات التعريف بالمؤسسة وقوائم التنقل وبيانات الفروع",
+        "تحرير مقالات المدونة وتصنيفها وإضافة الوسوم وجدولة النشر",
+        "نشر المناقصات المنجزة في صفحات مخصصة لكل مناقصة",
+        "إدارة مكتبة الوسائط وإعدادات الفهرسة وإعادة توجيه الروابط",
+        "تخصيص صلاحيات المستخدمين وتسجيل التغييرات الإدارية"
+      ],
+      "featuresEn": [
+        "Search the catalog and filter by category or brand.",
+        "Compare variants, specifications and photos in Arabic and English.",
+        "Add multiple items and quantities to a single quote request.",
+        "Find requests by reference or customer details and update their status.",
+        "View requests by status and identify the most requested products.",
+        "Browse branches by city on a map or allow location access to find the nearest branch.",
+        "Manage company pages, navigation and branch information.",
+        "Edit, categorize, tag and schedule blog posts.",
+        "Publish a dedicated page for each completed tender.",
+        "Manage media, indexing settings and redirects.",
+        "Assign user permissions and log administrative changes."
+      ],
+      "results": [
+        {
+          "label": "تحديد الصنف المطلوب",
+          "value": "يرى فريق المبيعات الخيارات والمواصفات التي اختارها التاجر مع الكمية المطلوبة لكل بند.",
+          "labelEn": "Product selection",
+          "valueEn": "Sales staff see the exact variant, specifications and quantity for each line."
+        },
+        {
+          "label": "حفظ تفاصيل الطلب",
+          "value": "تبقى بيانات الأصناف وقت الإرسال متاحة للفريق حتى إذا تغيّرت مواصفاتها في الكتالوج.",
+          "labelEn": "Request history",
+          "valueEn": "Item details stay available as submitted, even after catalog edits."
+        },
+        {
+          "label": "متابعة التواصل",
+          "value": "يستطيع الفريق استرجاع الطلب برقمه المرجعي ومعرفة ما إذا جرى التواصل مع صاحبه.",
+          "labelEn": "Follow-up",
+          "valueEn": "Staff can look up a reference and check whether the customer has been contacted."
+        },
+        {
+          "label": "معرفة المنتجات الأكثر طلبًا",
+          "value": "تُظهر لوحة الإدارة الأصناف الأكثر ورودًا في طلبات عروض الأسعار خلال الفترة المحددة.",
+          "labelEn": "Demand by product",
+          "valueEn": "The dashboard ranks items by how often dealers request them during a selected period."
+        },
+        {
+          "label": "الوصول إلى الفرع المناسب",
+          "value": "يمكن للزائر تحديد أقرب فرع إليه وفتح الاتجاهات أو الاتصال بالفرع مباشرة.",
+          "labelEn": "Branch access",
+          "valueEn": "Visitors can find the nearest branch, get directions or call directly."
+        }
+      ],
+      "stats": [
+        {
+          "label": "لغات الموقع",
+          "value": "2",
+          "description": "العربية والإنجليزية",
+          "labelEn": "Site languages",
+          "valueEn": "2",
+          "descriptionEn": "Arabic and English."
+        },
+        {
+          "label": "حالات طلب عرض السعر",
+          "value": "5",
+          "description": "جديد، تم التواصل، مؤهل، مغلق، غير مرغوب فيه",
+          "labelEn": "Quote request statuses",
+          "valueEn": "5",
+          "descriptionEn": "New, contacted, qualified, closed and spam."
+        }
+      ],
+      "seo": {
+        "metaTitle": "الوصابي للتجارة – كتالوج الإطارات وقطع الغيار | سمارت إيجنسي",
+        "metaTitleEn": "Al Wosabi Trading – Parts Catalog | Smart Agency",
+        "metaDescription": "كيف ربطت سمارت إيجنسي كتالوج الوصابي ثنائي اللغة بسلة طلبات عروض الأسعار ولوحة المبيعات ودليل الفروع التفاعلي.",
+        "metaDescriptionEn": "Explore how Smart Agency connected Al Wosabi’s bilingual parts catalog to multi-item quote requests, sales tracking and an interactive branch finder.",
+        "keywords": [
+          "الوصابي للتجارة",
+          "كتالوج قطع الغيار",
+          "إطارات الدراجات النارية",
+          "طلبات عروض الأسعار",
+          "تصميم مواقع الشركات",
+          "إدارة المنتجات",
+          "خريطة الفروع",
+          "مواقع ثنائية اللغة"
+        ],
+        "keywordsEn": [
+          "Al Wosabi Trading",
+          "spare parts catalog",
+          "motorcycle tires",
+          "quote requests",
+          "corporate web design",
+          "product management",
+          "branch map",
+          "bilingual websites"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "talentgate-football",
+    "existingSlug": "talentgate-sports-academy-platform",
+    "existingId": "69e89222c1d39198c090c428",
+    "technologyNames": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Flutter",
+      "NestJS",
+      "Node.js",
+      "PostgreSQL",
+      "Redis",
+      "Docker"
+    ],
+    "categoryLabels": [
+      "منصات Saas",
+      "مواقع إلكترونية",
+      "تطبيقات الجوال"
+    ],
+    "projectUrl": "https://talentgatefootball.com/",
+    "year": "",
+    "names": [
+      "تالينت جيت",
+      "TalentGate Football"
+    ],
+    "content": {
+      "title": "تالينت جيت لأكاديميات كرة القدم",
+      "titleEn": "TalentGate — Football Academies",
+      "summary": "ينظّم المدرب الحصص والمباريات ويقيّم أداء اللاعبين. يرى كل لاعب كيف تتطور مهاراته ويتلقى دروسًا تناسب مركزه.",
+      "summaryEn": "Coaches schedule training and matches and assess performance. Players track their progress and get lessons tailored to their position.",
+      "industry": "الرياضة وإدارة أكاديميات كرة القدم",
+      "industryEn": "Football academy management",
+      "challenge": "يصعب على مدير الأكاديمية متابعة الحضور والتحصيل عندما تتوزع مواعيد الفريق وكشوف الحضور والدفعات بين الرسائل والجداول. ويحتاج المدرب إلى سجل يوضح تطوّر كل لاعب بما يناسب مركزه، بينما يريد اللاعب معرفة موعد حصته المقبلة والمهارات التي يمكنه تحسينها قبلها.",
+      "challengeEn": "When schedules, attendance and payments are scattered across messages and spreadsheets, directors struggle to reconcile them. Coaches need a record of progress by position, and players need to know when to train and which skills to work on.",
+      "solution": "طوّرت سمارت إيجنسي لوحتين للويب وتطبيقين للجوال بالعربية والإنجليزية، وربطتها بخدمة موحّدة تفصل بيانات كل أكاديمية وتحدّد ما يستطيع كل مستخدم الاطلاع عليه وتعديله. تراجع إدارة المنصة طلبات التسجيل وتدير الباقات، وينظّم مدير الأكاديمية الفئات والمدربين والاشتراكات. ومن تطبيق الطاقم، يفتح المدرب حصة اليوم لتسجيل الحضور وتقييم اللاعبين، ثم يجد اللاعب في تطبيقه جدول الفريق ونتائج تقييماته وبطاقة قدراته ودروسًا تناسب مركزه.",
+      "solutionEn": "Smart Agency built two web dashboards and two mobile apps in Arabic and English. A shared service isolates academy records and controls access. Platform staff review registrations and plans, while directors manage squads, coaches and fees. Coaches record attendance and assessments in the staff app. Players see their schedule, ratings, skill card and lessons in their own app.",
+      "features": [
+        "استقبال طلبات تسجيل الأكاديميات ومراجعتها، وضبط الدولة والعملة والمنطقة الزمنية، وإدارة حالة كل أكاديمية وحساب مديرها.",
+        "إدارة فئات الأكاديمية وإسنادها إلى المدربين، مع تطبيق موحّد للمدير والمدرب يعرض لكل منهما الأدوات والفئات المسموح بها.",
+        "انضمام اللاعب برمز الأكاديمية أو إضافته من لوحة الإدارة، ومراجعة الطلبات وتحديث الصور والملفات ونقل اللاعبين بين الفئات مع حفظ سجل الانتقالات.",
+        "تنظيم برنامج الفريق لكل فئة، وتوليد الحصص من جدول التدريب الأسبوعي، وتحديد المكان والمدة وملاحظات المدرب وإعادة الجدولة أو الإلغاء.",
+        "تسجيل الحضور والغياب والتأخر والغياب بعذر والإصابة لكل حصة، مع عرض سجل اللاعب ونسب الحضور على مستوى الفئة.",
+        "إعداد التشكيلة الافتراضية وقائمة الأساسيين والبدلاء، وتوثيق الأهداف والتمريرات الحاسمة والبطاقات والإصابات والنتيجة في مركز المباراة.",
+        "إعداد قوالب تقييم بمعايير وأوزان محددة، وتسجيل التقييمات الأسبوعية فرديًا أو لمجموعة من اللاعبين، وعرض المتوسطات الشهرية لكل معيار.",
+        "بطاقة قدرات تحسب التقدير العام بأوزان تختلف حسب مركز اللاعب، وتعرض ستة مؤشرات رئيسية مستخلصة من ثماني مهارات.",
+        "مكتبة دروس حسب المركز والمستوى تدعم الصور والفيديو، مع توصيات تراعي المهارات الثلاث الأقل تقييمًا لدى اللاعب.",
+        "شارات للإنجازات مثل تسجيل أول هدف وصناعة الأهداف والانتظام في الحضور، مع اختيار لاعب الشهر وعرض المكرّمين في لوحة الشرف.",
+        "نشر إعلانات الأكاديمية وإرسال إشعارات موجّهة وتذكيرات تلقائية بالتدريبات والمباريات واستحقاق الرسوم، مع صندوق للإشعارات وتفضيلات للتنبيه.",
+        "متابعة رسوم اللاعبين الشهرية والدفعات الجزئية والإعفاءات وإيقاف الاشتراك مؤقتًا، وتخصيص وسائل التحصيل ومراجعة سجل الدفعات وإلغائها.",
+        "لوحات متابعة وتقارير للحضور والمباريات والتقييمات والاشتراكات، مع تصفية النتائج حسب الفئة والفترة وتصديرها بصيغة CSV.",
+        "إدارة باقات الأكاديميات وحدود اللاعبين والمدربين والفئات والمزايا المتاحة، ومتابعة طلبات الترقية والتجديد وأكواد التفعيل وقسائم الخصم والفواتير.",
+        "مراجعة إثباتات الدفع اليدوي لاشتراكات الأكاديميات، ودعم الدفع الإلكتروني عبر FastSpring عند تهيئته، مع مطابقة تأكيد الدفع بالطلب المعني.",
+        "إدارة فريق المنصة وصلاحياته، وتفعيل التحقق بخطوتين لحسابات الإدارة، ومراجعة سجلات العمليات في لوحتي المنصة والأكاديمية."
+      ],
+      "featuresEn": [
+        "Review academy applications and manage country, currency, time zone, status and director accounts.",
+        "Assign squads to coaches and restrict access by role in a shared staff app.",
+        "Enroll players by code or through the dashboard, review applications, update photos and profiles and retain transfer histories.",
+        "Generate sessions from weekly schedules and manage venues, duration, notes, cancellations and rescheduling.",
+        "Record attendance, absences, late arrivals, excused absences and injuries, with player histories and squad rates.",
+        "Set formations, starters and substitutes and log goals, assists, cards, injuries and scores in the match center.",
+        "Define weighted assessment templates, assess individuals or groups weekly and view monthly averages by criterion.",
+        "Calculate position-specific ratings and summarize eight skills in six indicators on a player card.",
+        "Recommend illustrated and video lessons by position, level and the three lowest-rated skills.",
+        "Award badges for goals, assists and attendance, select a player of the month and display honors.",
+        "Publish announcements, target notifications and automate training, match and fee reminders with inbox preferences.",
+        "Track monthly fees, partial payments, waivers and pauses, configure collection methods and review or reverse payments.",
+        "Filter attendance, match, assessment and subscription reports by squad and period and export CSV files.",
+        "Manage plan limits and benefits, upgrades, renewals, activation codes, vouchers and invoices.",
+        "Review manual payment evidence or match FastSpring confirmations to academy orders when enabled.",
+        "Manage staff permissions, enable two-step verification and audit platform and academy activity."
+      ],
+      "results": [
+        {
+          "label": "تجهيز الأكاديمية عند قبول طلبها",
+          "value": "ينشئ النظام حساب المدير ورمز الأكاديمية والفئة الأولى والاشتراك الأولي عند اعتماد الطلب، فيستطيع المدير البدء بإضافة الطاقم واللاعبين.",
+          "labelEn": "Academy setup",
+          "valueEn": "Approval creates the director account, academy code, first squad and initial subscription so staff and players can join."
+        },
+        {
+          "label": "توحيد برنامج كل فئة",
+          "value": "يرجع المدرب واللاعب إلى الموعد والمكان نفسيهما، ويتلقى اللاعب إشعارًا عند تغيير الموعد أو إلغاء الحصة.",
+          "labelEn": "Shared schedule",
+          "valueEn": "Coaches and players see the same time and venue. Players receive updates if a session changes or is canceled."
+        },
+        {
+          "label": "متابعة تطوّر اللاعب",
+          "value": "تتحول التقييمات الأسبوعية إلى ملخص شهري يوضح متوسط كل معيار وعدد التقييمات التي بُني عليها، فيستطيع المدرب مراجعة أداء اللاعب عبر الأشهر.",
+          "labelEn": "Player development",
+          "valueEn": "Monthly summaries show the average and number of weekly assessments behind each criterion, allowing coaches to compare months."
+        },
+        {
+          "label": "توجيه التدريب الفردي",
+          "value": "يرى اللاعب المهارات التي تحتاج إلى اهتمام، ويجد دروسًا من مكتبة مركزه ترتبط بأقل مهاراته تقييمًا عند توافرها.",
+          "labelEn": "Individual training",
+          "valueEn": "Players see areas for improvement and available lessons for their position and lowest-rated skills."
+        },
+        {
+          "label": "توضيح المستحقات الشهرية",
+          "value": "يستطيع المدير الرجوع إلى دفعات أي لاعب ومعرفة المبلغ المتبقي عن كل شهر، ويطّلع اللاعب على المبلغ المستحق وحالة اشتراكه من هاتفه.",
+          "labelEn": "Monthly balances",
+          "valueEn": "Directors can review payments and outstanding amounts by month. Players can check dues and membership status on their phones."
+        },
+        {
+          "label": "فصل الحسابات المالية",
+          "value": "تتابع الأكاديمية رسوم لاعبيها بصورة مستقلة عن طلبات شراء باقتها وفواتير اشتراكها في المنصة.",
+          "labelEn": "Separate accounts",
+          "valueEn": "Academies track player fees separately from their own platform orders and invoices."
+        }
+      ],
+      "stats": [
+        {
+          "label": "واجهات رئيسية",
+          "value": "4",
+          "description": "لوحة إدارة المنصة ولوحة الأكاديمية على الويب، وتطبيق للمدير والمدرب وآخر للاعب.",
+          "labelEn": "Main interfaces",
+          "valueEn": "4",
+          "descriptionEn": "Web dashboards for the platform and academy, a staff app and a player app."
+        },
+        {
+          "label": "مجموعات لمراكز اللعب",
+          "value": "6",
+          "description": "حراس المرمى وقلوب الدفاع والأظهرة ولاعبو الوسط والأجنحة والمهاجمون، ولكل مجموعة معايير قدرات خاصة بها.",
+          "labelEn": "Position groups",
+          "valueEn": "6",
+          "descriptionEn": "Goalkeepers, center backs, fullbacks, midfielders, wingers and forwards each have distinct criteria."
+        },
+        {
+          "label": "مهارات لكل مركز",
+          "value": "8",
+          "description": "تدخل ثماني مهارات بأوزان مختلفة في حساب التقدير العام، وتُلخّصها بطاقة اللاعب في ستة مؤشرات.",
+          "labelEn": "Skills per position",
+          "valueEn": "8",
+          "descriptionEn": "Eight weighted skills determine the overall rating and appear as six indicators on the player card."
+        }
+      ],
+      "seo": {
+        "metaTitle": "تالينت جيت لإدارة أكاديميات كرة القدم | سمارت إيجنسي",
+        "metaTitleEn": "TalentGate Football – Academy Management | Smart Agency",
+        "metaDescription": "دراسة مشروع تالينت جيت من سمارت إيجنسي لإدارة الأكاديميات والاشتراكات وربط تقييمات المدربين بدروس تناسب مركز كل لاعب.",
+        "metaDescriptionEn": "See how Smart Agency built TalentGate Football to manage academy fees and fixtures and turn coach assessments into position-specific lessons.",
+        "keywords": [
+          "تالينت جيت",
+          "TalentGate Football",
+          "بوابة المواهب",
+          "إدارة أكاديميات كرة القدم",
+          "برنامج الفريق",
+          "تقييم لاعبي كرة القدم",
+          "بطاقة قدرات اللاعب",
+          "تسجيل حضور اللاعبين",
+          "إدارة المباريات والتشكيلات",
+          "اشتراكات الأكاديميات"
+        ],
+        "keywordsEn": [
+          "TalentGate",
+          "TalentGate Football",
+          "football talent portal",
+          "football academy management",
+          "team schedules",
+          "player assessments",
+          "player skill cards",
+          "attendance tracking",
+          "match lineups",
+          "academy subscriptions"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "tagadod",
+    "existingSlug": "tagadod-omnichannel-commerce-services-platform",
+    "existingId": "69e899d0c1d39198c090c43f",
+    "technologyNames": [
+      "Flutter",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "NestJS",
+      "Node.js",
+      "MongoDB",
+      "Redis",
+      "Qdrant db",
+      "WebSocket",
+      "Docker"
+    ],
+    "categoryLabels": [
+      "متاجر إلكترونية",
+      "تطبيقات الجوال",
+      "مواقع إلكترونية",
+      "أتمتة"
+    ],
+    "projectUrl": "https://tagadod.app/",
+    "year": "",
+    "names": [
+      "تجدد",
+      "Tagadod"
+    ],
+    "content": {
+      "title": "تجدد للتجارة والصيانة",
+      "titleEn": "Tagadod — Shopping & Maintenance",
+      "summary": "يختار العميل منتجات متوفرة في منطقته، ويحسب تكلفة إضاءة الغرفة ويقارن عروض الصيانة. تتزامن الأسعار والكميات مع أونكس.",
+      "summaryEn": "Customers check local stock, estimate room lighting costs and compare maintenance quotes. Prices and stock sync with Onyx.",
+      "industry": "التجارة الإلكترونية وخدمات الكهرباء والإنارة والطاقة الشمسية",
+      "industryEn": "Electrical supplies, lighting and solar energy retail",
+      "challenge": "قد يتوفر الصنف نفسه في الشمال والجنوب برقم صنف مختلف، وقد يختلف سعره وعملة بيعه بين المنطقتين، وقد تكفي الكمية لشراء قطعة واحدة دون أن تكفي لإنارة غرفة كاملة. يحتاج العميل إلى معرفة الخيارات التي تلبي احتياجه قبل الدفع، ويحتاج فريق المتجر إلى مطابقة الطلب مع المخزن الصحيح ومراجعة الحوالة ومتابعة ما يرد بعد البيع من طلبات صيانة.",
+      "challengeEn": "The same item can have different codes, prices and currencies in northern and southern Yemen. Stock may cover one unit but fall short of a whole room. Customers need viable options before paying, while staff need the right warehouse, transfer details and a way to handle after-sales requests.",
+      "solution": "ربطنا تطبيق الجوال ومتجر الويب ولوحة الإدارة بخدمات مشتركة للمنتجات والتسعير والطلبات. تُزامن المنصة أسعار الأصناف وكمياتها مع نظام أونكس، وتطابق كل صنف مع المنتج أو الخيار المقابل له في مخزن المنطقة. تستخدم حاسبة الإضاءة هذه البيانات لاقتراح الكمية والتكلفة، ويعيد المتجر التحقق من المخزون عند الطلب. وللصيانة مسار يربط العميل بالمهندسين من تقديم الطلب حتى التقييم. وصُممت بوابة مستقلة للموردين تعرض لكل مورد أصنافه ومخزونه عند تفعيلها.",
+      "solutionEn": "Smart Agency connected the mobile app, web store and dashboard to shared pricing, catalog and order services. The store maps Onyx prices and quantities to regional variants, uses them in the lighting calculator and rechecks stock at checkout. Customers can request maintenance, compare engineers and rate the work. A separate supplier portal shows each supplier their own items and stock when enabled.",
+      "features": [
+        "موقع تعريفي بالعربية والإنجليزية يعرض العلامات التجارية والمنتجات والمشاريع والأخبار، مع إدارة المحتوى والصور من لوحة التحكم.",
+        "تطبيق جوال ومتجر ويب يدعمان العربية والإنجليزية، مع التحقق برمز يُرسل إلى الهاتف وإدارة الحساب والعناوين وتحديد الموقع على الخريطة.",
+        "تصفح الفئات والعلامات التجارية، والبحث باقتراحات فورية، وتصفية المنتجات حسب خصائصها وحفظها في المفضلة.",
+        "إدارة خيارات المنتج وربط كل خيار برقم الصنف والسعر والكمية المتاحة في كل منطقة.",
+        "حاسبة إضاءة تستخدم نوع الغرفة وطولها وعرضها لحساب كمية الضوء المطلوبة واقتراح وحدات مناسبة مع عددها وقدرتها وتكلفتها وتوفرها.",
+        "أدلة تركيب مرتبطة بالمنتجات، مع إدارة محتواها وتحديد الأدلة الظاهرة للعملاء.",
+        "تحديد المخزن والعملات المتاحة حسب المنطقة، وإدارة أسعار الصرف وحساب قيمة السلة بعملة الشراء.",
+        "تطبيق العروض والقسائم وفق شروطها ونطاقها الجغرافي، مع تخصيص خصومات التجار واستثناء منتجات محددة منها.",
+        "مزامنة السلة ومراجعة الكميات والأسعار والخصومات قبل تأكيد الطلب، مع متابعة السلال المتروكة من لوحة الإدارة.",
+        "الدفع عند الاستلام وفق أهلية العميل، أو التحويل البنكي إلى حساب مناسب للمنطقة والعملة مع تسجيل رقم الحوالة وإمكانية إرفاق الإيصال من التطبيق.",
+        "مراجعة الدفع وتحديث حالة الطلب ومتابعة التجهيز، وإصدار فواتير البيع والمرتجعات بصيغة PDF ومعالجة الاسترداد الجزئي أو الكامل.",
+        "حجز الكميات للطلبات وتأكيد سحبها من المخزون أو تحرير الحجز عند الإلغاء أو انتهاء مهلته.",
+        "مزامنة دورية لأسعار أونكس وكمياته عبر قاعدة Access، مع سجل للدفعات والأصناف غير المرتبطة ومسار منفصل لاستيراد فواتير المبيعات وأرصدة المخازن للتقارير.",
+        "متابعة انخفاض المخزون ونفاده، مع تمييز الحد الافتراضي للتنبيه عن الحد المخصص للصنف.",
+        "إنشاء طلب صيانة بالموقع والتفاصيل، واستقبال عروض المهندسين ومقارنتها وقبول أحدها ثم تقييم الخدمة أو تقديم اعتراض.",
+        "ربط قسائم المهندسين بالطلبات واحتساب العمولات ومراجعة كشف الحركة وأثر المرتجعات على المستحقات.",
+        "تذاكر دعم بمحادثات فورية ومؤشرات للرسائل غير المقروءة، مع ردود جاهزة لفريق الدعم وتقييم الخدمة.",
+        "إدارة قاعدة معرفة المساعد «تيجو» من لوحة التحكم، وفهرسة المحتوى واختبار استرجاع الإجابات ومراجعة المحادثات.",
+        "إشعارات فورية ومجدولة، وحملات رسائل نصية تتيح معاينة المستلمين وإيقاف الإرسال واستئنافه وإعادة محاولة الرسائل المتعثرة.",
+        "تحليل رحلة العميل ومصادر الزيارات وعبارات البحث وتقسيم العملاء، مع تقارير للمبيعات والمنتجات والمخزون قابلة للتصدير.",
+        "توزيع صلاحيات الإدارة حسب الدور، مع سجل للعمليات الإدارية يمكن البحث فيه وتصديره."
+      ],
+      "featuresEn": [
+        "Manage bilingual pages for brands, products, projects and news, including images.",
+        "Shop in Arabic or English on mobile and web with phone verification, account controls and mapped addresses.",
+        "Browse categories and brands, get search suggestions, filter by attributes and save favorites.",
+        "Map each variant to its regional item code, price and available quantity.",
+        "Calculate light output from room type and dimensions and compare fixtures by quantity, wattage, cost and availability.",
+        "Publish selected installation guides alongside products.",
+        "Assign warehouses and currencies by region, maintain exchange rates and calculate cart totals in the purchase currency.",
+        "Apply regional offers, vouchers, dealer discounts and product exclusions.",
+        "Sync carts, recheck quantities, prices and discounts at checkout and review abandoned carts.",
+        "Offer eligible customers cash on delivery or regional bank transfers with currency-specific accounts, references and optional receipt uploads.",
+        "Verify payments, track fulfillment, issue PDF sales and return invoices and process full or partial refunds.",
+        "Reserve stock, commit deductions or release reservations on cancellation or expiry.",
+        "Sync Onyx prices and stock through Access, log batches and unmatched items and import invoices and warehouse balances separately for reporting.",
+        "Track low and depleted stock using default or item-specific thresholds.",
+        "Request maintenance at a location, compare and accept bids, then rate or dispute the service.",
+        "Link engineer vouchers to orders and review commissions, ledger entries and adjustments for returns.",
+        "Handle support tickets with live chat, unread counts, saved replies and service ratings.",
+        "Manage the Tigo assistant’s knowledge base, index material, test retrieval and review conversations.",
+        "Schedule alerts and run SMS campaigns with recipient previews, pause, resume and retry controls.",
+        "Analyze journeys, traffic sources, search terms and customer segments and export sales, product and inventory reports.",
+        "Assign role-based permissions and search or export administrative activity logs."
+      ],
+      "results": [
+        {
+          "label": "اختيار الإضاءة حسب المساحة",
+          "value": "يستطيع العميل مقارنة بدائل تفي باحتياج الغرفة ورؤية عدد الوحدات وتكلفتها الإجمالية قبل إضافتها إلى السلة.",
+          "labelEn": "Lighting by room",
+          "valueEn": "Shoppers can compare options that meet the room’s needs and see unit counts and total costs before adding them to the cart."
+        },
+        {
+          "label": "تحديد مصدر الطلب",
+          "value": "يرتبط كل صنف بمخزن المنطقة وسعره المتاح فيها، فيستطيع فريق التجهيز الرجوع إلى رقم الصنف الصحيح حتى عند اختلافه بين المخازن.",
+          "labelEn": "Regional fulfillment",
+          "valueEn": "Each line points to the regional warehouse, price and correct item code, even when codes differ across warehouses."
+        },
+        {
+          "label": "متابعة تحديثات المخزون",
+          "value": "يعرف مسؤول المخزون أي الأصناف وصلت من أونكس وأيها ما زال يحتاج إلى ربط بالكتالوج، ويمكنه مراجعة سجل المزامنة لكل مخزن.",
+          "labelEn": "Inventory updates",
+          "valueEn": "Staff can review each warehouse sync and identify Onyx items still awaiting a catalog match."
+        },
+        {
+          "label": "مراجعة المدفوعات والمرتجعات",
+          "value": "يجد الموظف مرجع الحوالة وإثباتها المرفق ضمن الطلب، ويستطيع الرجوع إلى فاتورة البيع وفاتورة المرتجع عند التسوية.",
+          "labelEn": "Payments and returns",
+          "valueEn": "Staff can reconcile the transfer reference and receipt against the order, sales invoice and return invoice."
+        },
+        {
+          "label": "متابعة الصيانة من مكان واحد",
+          "value": "يجمع طلب الصيانة عروض المهندسين والعرض المقبول وحالة التنفيذ والتقييم، فيستطيع العميل الرجوع إلى ما اتفق عليه مع المهندس.",
+          "labelEn": "Maintenance history",
+          "valueEn": "Customers can revisit quotes, the accepted offer, work status and rating in one request."
+        },
+        {
+          "label": "تحديد مواضع تعثر الشراء",
+          "value": "يستطيع الفريق مراجعة عمليات البحث التي لم تُظهر نتائج وتتبع الانتقال من مشاهدة المنتجات إلى السلة ثم إتمام الطلب لتحديد المرحلة التي يغادر عندها العملاء.",
+          "labelEn": "Checkout analysis",
+          "valueEn": "Teams can inspect searches with no results and see where customers leave between product views, cart and checkout."
+        }
+      ],
+      "stats": [
+        {
+          "label": "مناطق البيع",
+          "value": "2",
+          "description": "الشمال والجنوب، ولكل منطقة مخزن وأسعار وإعدادات عملة مستقلة.",
+          "labelEn": "Sales regions",
+          "valueEn": "2",
+          "descriptionEn": "North and South each have their own warehouse, prices and currency settings."
+        },
+        {
+          "label": "عملات المتجر",
+          "value": "3",
+          "description": "الريال اليمني والريال السعودي والدولار الأمريكي، بحسب العملات المفعّلة في كل منطقة.",
+          "labelEn": "Store currencies",
+          "valueEn": "3",
+          "descriptionEn": "Yemeni rial, Saudi riyal and US dollar, subject to regional availability."
+        },
+        {
+          "label": "أنواع المساحات في حاسبة الإضاءة",
+          "value": "9",
+          "description": "تتضمن الإعدادات الافتراضية غرفة النوم والصالة والمجلس وغرفة الطعام والمطبخ والحمام والمكتب والممر والمدخل.",
+          "labelEn": "Room types",
+          "valueEn": "9",
+          "descriptionEn": "Defaults cover bedrooms, living rooms, majlis reception rooms, dining rooms, kitchens, bathrooms, offices, corridors and entrances."
+        }
+      ],
+      "seo": {
+        "metaTitle": "تجدد للتجارة الإلكترونية وخدمات الصيانة | سمارت إيجنسي",
+        "metaTitleEn": "Tagadod – E-commerce and Maintenance | Smart Agency",
+        "metaDescription": "تعرّف على تطوير سمارت إيجنسي لمتجر تجدد وتطبيقه في اليمن، من مزامنة مخزون أونكس وحساب الإضاءة إلى مقارنة عروض المهندسين.",
+        "metaDescriptionEn": "Explore Smart Agency’s work on Tagadod in Yemen, from regional Onyx inventory and lighting estimates to mobile checkout and maintenance quotes.",
+        "keywords": [
+          "تجدد",
+          "Tagadod",
+          "متجر كهربائيات في اليمن",
+          "تطبيق تجارة إلكترونية",
+          "منتجات الطاقة الشمسية",
+          "حاسبة الإضاءة",
+          "مزامنة مخزون أونكس",
+          "إدارة المخازن",
+          "طلبات الصيانة",
+          "عروض المهندسين"
+        ],
+        "keywordsEn": [
+          "Tagadod store",
+          "Tagadod",
+          "electrical supplies in Yemen",
+          "e-commerce app",
+          "solar products",
+          "lighting calculator",
+          "Onyx inventory synchronization",
+          "warehouse management",
+          "maintenance requests",
+          "engineer quotes"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "maintenance-request-system",
+    "existingSlug": "maintenance-management-system",
+    "existingId": "69e908b8c1d39198c090c4da",
+    "technologyNames": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "NestJS",
+      "Node.js",
+      "MongoDB",
+      "Redis",
+      "WebSocket",
+      "Docker"
+    ],
+    "categoryLabels": [
+      "مواقع إلكترونية",
+      "أتمتة"
+    ],
+    "projectUrl": "https://maintenance.smartagency-ye.com/",
+    "year": "",
+    "names": [
+      "نظام طلبات الصيانة"
+    ],
+    "content": {
+      "title": "صيانة المرافق الجامعية",
+      "titleEn": "Campus Maintenance",
+      "summary": "يرسل المبلّغ صورة العطل وموقعه، ويوثّق المهندس الإصلاح لاعتماد الاستشاري. ويتابع الفريق الصيانة الوقائية لكل آلة.",
+      "summaryEn": "Staff report faults with photos and locations. Engineers document repairs for consultant approval, and teams schedule preventive maintenance.",
+      "industry": "إدارة الصيانة والتشغيل",
+      "industryEn": "Facilities operations and maintenance",
+      "challenge": "عند ورود بلاغ عن عطل في أحد المباني، يحتاج فريق الصيانة إلى تحديد موقعه بدقة، وتوجيهه إلى القسم المختص، ومعرفة من يتولى الإصلاح. وتحتاج الإدارة إلى التمييز بين طلب متوقف وآخر ينتظر الاعتماد، ومتابعة المهام الوقائية التي حان موعدها ومعرفة الآلات التي تتكرر أعطالها.",
+      "challengeEn": "Teams need to locate a fault, route it to the right department and identify the engineer responsible. Managers need to distinguish paused work from requests awaiting approval, track preventive tasks and spot recurring failures.",
+      "solution": "طوّرنا تطبيق ويب قابلًا للتثبيت يتيح للمبلّغ تحديد الموقع والطابق ووصف العطل وإرفاق الصور دون تسجيل الدخول. يحوّل الفريق البلاغ إلى طلب مرتبط بالآلة، ويحدّد المهندس المكوّنات التي تحتاج إلى صيانة ويوثّق ما نفّذه. يراجع الاستشاري العمل ويعتمده أو يعيده إلى المهندس مع توضيح السبب. وللصيانة الوقائية، ينشئ النظام المهام المتكررة تلقائيًا ويعرض مواعيدها في تقويم يتيح للإدارة متابعة الاستحقاق والتأخر إلى جانب الطلبات الطارئة.",
+      "solutionEn": "Smart Agency built an installable web app for reporting faults with locations, floors and photos without signing in. Teams turn reports into work orders linked to machines. Engineers record the components and work completed. Consultants approve the work or return it with reasons. A calendar shows automatically generated preventive tasks and overdue work alongside emergency requests.",
+      "features": [
+        "تقديم بلاغ بالعربية أو الإنجليزية، مع تصوير العطل بالكاميرا أو رفع صور من الجهاز والحصول على رقم مرجعي للبلاغ.",
+        "إسناد البلاغ إلى مهندس من القسم أو إسناده ذاتيًا، وتحويله بين الأقسام مع تسجيل السبب وإضافة ملاحظات المراجعة.",
+        "إنشاء طلب صيانة مباشرة أو من بلاغ أو مهمة وقائية، مع ترقيم تلقائي وتسجيل الاحتياجات وحفظ مسودة الطلب محليًا.",
+        "إدارة المواقع والطوابق والأقسام والأنظمة والآلات، وتحديد نطاق العمل على الآلة كاملة أو على مكوّنات بعينها.",
+        "جدولة الصيانة الوقائية وتوليد المهام المتكررة تلقائيًا، مع إسنادها للمهندسين أو إتاحتها للقبول وعرضها في تقويم أسبوعي أو شهري.",
+        "تسجيل تفاصيل التنفيذ وملاحظات المهندس والاستشاري ومراقب الصيانة والسلامة ومدير المشروع، مع اعتماد الإنجاز أو إعادته لاستكمال العمل.",
+        "إشعارات فورية داخل النظام للمعنيين بالبلاغات والإسناد والتحويل وقرارات الاعتماد، مع عدّاد لغير المقروء وفتح السجل المرتبط بالإشعار.",
+        "لوحة تشغيل تعرض الطلبات الطارئة والمتوقفة وأعمار الطلبات غير المغلقة، ومركز تحليلات لمقارنة الفترات ومعدلات الإنجاز والتوقف ومتوسط زمن الإنجاز.",
+        "بحث موحّد في الطلبات والبلاغات والآلات والمستخدمين، مع تصفية قائمة الطلبات وترتيبها وتخصيص أعمدتها وحفظ طرق العرض ومعاينة الطلبات.",
+        "تصفية التقارير حسب الفترة والمهندس والاستشاري المعتمِد وحالة الطلب، وتصديرها بصيغتي PDF وExcel أو تنزيل مجموعة تقارير في ملف ZIP مع متابعة تقدّم التجهيز.",
+        "إدارة حسابات المستخدمين وصلاحياتهم حسب الدور ونطاق الأقسام، مع تغيير كلمة المرور واستعادتها برمز تحقق يُرسل عبر البريد الإلكتروني.",
+        "سجل تدقيق لتتبّع إجراءات المستخدمين وتغييرات الطلبات، وسلة محذوفات تتيح للإدارة استعادة السجلات المحذوفة."
+      ],
+      "featuresEn": [
+        "Submit a fault in Arabic or English with camera or uploaded photos and receive a reference number.",
+        "Assign or claim reports, transfer them between departments with reasons and add review notes.",
+        "Create numbered work orders directly or from reports and preventive tasks, record requirements and save drafts locally.",
+        "Organize sites, floors, departments, systems and machines and specify whole machines or individual components.",
+        "Generate recurring tasks, assign them or let engineers claim them and view weekly or monthly calendars.",
+        "Record work and notes from engineers, consultants, maintenance and safety supervisors and project managers, then approve or return work.",
+        "Receive live alerts for reports, assignments, transfers and decisions with unread counts and links to records.",
+        "Monitor emergencies, stalled work and open request age and compare completion rates, stoppages and average turnaround across periods.",
+        "Search orders, reports, machines and users, filter and sort requests, customize columns, save views and preview records.",
+        "Filter by period, engineer, approving consultant and status, export PDF or Excel and track ZIP preparation for bulk downloads.",
+        "Manage accounts by role and department and support password changes and email code recovery.",
+        "Audit user actions and order changes and restore deleted records from the recycle bin."
+      ],
+      "results": [
+        {
+          "label": "تسجيل بيانات العطل مرة واحدة",
+          "value": "ينتقل الموقع والطابق والقسم ووصف العطل من البلاغ إلى طلب الصيانة تلقائيًا، مع بقاء الطلب مرتبطًا بالبلاغ الأصلي.",
+          "labelEn": "Single entry",
+          "valueEn": "Location, floor, department and fault details carry over to the work order, which stays linked to the report."
+        },
+        {
+          "label": "تحديد الخطوة التالية لكل طلب",
+          "value": "تُظهر تفاصيل الطلب المهندس المسؤول وحالة التنفيذ وسبب التوقف، وتبيّن متى ينتظر العمل مراجعة الاستشاري.",
+          "labelEn": "Next action",
+          "valueEn": "Each order shows the assigned engineer, progress, reasons for delays and whether a consultant needs to review it."
+        },
+        {
+          "label": "توثيق قرار الإغلاق",
+          "value": "يمكن الرجوع إلى ما نفّذه المهندس وملاحظات المراجعين وأسباب الإعادة واسم الاستشاري الذي اعتمد الإنجاز وتوقيت الاعتماد.",
+          "labelEn": "Closure history",
+          "valueEn": "Teams can review work, feedback, reasons for returns and the approving consultant’s name and timestamp."
+        },
+        {
+          "label": "متابعة الالتزام بالخطة الوقائية",
+          "value": "يعرض التقويم المهام المستحقة والمكتملة والمتأخرة والملغاة، ويحسب نسبة الإنجاز من المهام المستحقة بعد استبعاد الملغاة.",
+          "labelEn": "Preventive schedule",
+          "valueEn": "The calendar distinguishes due, completed, overdue and canceled tasks. Completion rates exclude cancellations."
+        },
+        {
+          "label": "تحديد الآلات التي تحتاج إلى متابعة",
+          "value": "يجمع ملف الآلة تاريخ الصيانة الطارئة والوقائية ويعرض عدد الأعطال الطارئة خلال آخر 30 و90 يومًا، ما يساعد الإدارة على تحديد أولويات الفحص.",
+          "labelEn": "Inspection priorities",
+          "valueEn": "Machine histories combine emergency and preventive work with fault counts over the last 30 and 90 days."
+        },
+        {
+          "label": "تحديد أوقات تركز الأعطال",
+          "value": "تبيّن الخرائط الحرارية الأيام والساعات التي يكثر فيها ورود الطلبات الطارئة، وتكشف توزيع الطلبات بين المواقع والأنظمة.",
+          "labelEn": "Fault patterns",
+          "valueEn": "Heat maps reveal peak days and hours for emergencies and show how requests vary by site and system."
+        }
+      ],
+      "stats": [
+        {
+          "label": "أدوار المستخدمين",
+          "value": "6",
+          "description": "مدير النظام، ومدير الصيانة، ومدير المشروع، والاستشاري، والمهندس، ومراقب الصيانة والسلامة.",
+          "labelEn": "User roles",
+          "valueEn": "6",
+          "descriptionEn": "Administrator, maintenance manager, project manager, consultant, engineer and maintenance and safety supervisor."
+        },
+        {
+          "label": "دورات تكرار الصيانة الوقائية",
+          "value": "4",
+          "description": "أسبوعية وشهرية وربع سنوية ونصف سنوية.",
+          "labelEn": "Preventive intervals",
+          "valueEn": "4",
+          "descriptionEn": "Weekly, monthly, quarterly and twice yearly."
+        },
+        {
+          "label": "أنواع الصيانة",
+          "value": "2",
+          "description": "صيانة طارئة لمعالجة الأعطال وصيانة وقائية تُنفّذ وفق جدول.",
+          "labelEn": "Maintenance types",
+          "valueEn": "2",
+          "descriptionEn": "Emergency repairs and scheduled preventive work."
+        }
+      ],
+      "seo": {
+        "metaTitle": "نظام طلبات الصيانة للمرافق الجامعية | سمارت إيجنسي",
+        "metaTitleEn": "Campus Maintenance Request System | Smart Agency",
+        "metaDescription": "كيف طوّرت سمارت إيجنسي نظامًا للمرافق الجامعية يربط بلاغات الأعطال بأوامر العمل واعتماد الاستشاري وتقويم الصيانة الوقائية.",
+        "metaDescriptionEn": "See how Smart Agency linked campus fault reports to work orders, consultant approval, machine histories and preventive maintenance schedules.",
+        "keywords": [
+          "نظام طلبات الصيانة",
+          "إدارة المرافق الجامعية",
+          "بلاغات الأعطال",
+          "الصيانة الطارئة",
+          "جدولة الصيانة الوقائية",
+          "متابعة أعمال المهندسين",
+          "اعتماد الاستشاري",
+          "سجل صيانة الآلات",
+          "تحليل الأعطال المتكررة",
+          "تقارير الصيانة"
+        ],
+        "keywordsEn": [
+          "maintenance request system",
+          "campus facilities management",
+          "fault reporting",
+          "emergency maintenance",
+          "preventive scheduling",
+          "engineer assignments",
+          "consultant approval",
+          "machine service history",
+          "recurring fault analysis",
+          "maintenance reports"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "wamadat",
+    "existingSlug": null,
+    "technologyNames": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Flutter",
+      "PostgreSQL",
+      "Redis",
+      "Docker"
+    ],
+    "categoryLabels": [
+      "مواقع إلكترونية",
+      "تطبيقات الجوال",
+      "متاجر إلكترونية",
+      "منصات Saas"
+    ],
+    "projectUrl": "https://wmt.sa/",
+    "year": "2026",
+    "names": [
+      "ومضات",
+      "منصة ومضات للتدريب والتطوير"
+    ],
+    "content": {
+      "title": "ومضات للتدريب الإلكتروني",
+      "titleEn": "Wamadat — Online Training",
+      "summary": "يحجز المتدرب برنامجه ويتابع دروسه وواجباته عبر الويب والجوال، ويسجّل فريق التدريب الحضور ويصدر شهادات قابلة للتحقق.",
+      "summaryEn": "Learners book courses and complete lessons and assignments on web and mobile. Staff track attendance and issue verifiable certificates.",
+      "industry": "التعليم والتدريب",
+      "industryEn": "Education and training",
+      "challenge": "يحتاج فريق التدريب إلى معرفة من سدّد الرسوم، ومن يحق له دخول البرنامج، ومن استوفى شروط الشهادة. وتختلف أدلة الإنجاز بين حضور جلسة وإتمام درس وتسليم واجب، ما يجعل متابعة كل متدرّب عبر مراحل البرنامج مهمة معقدة.",
+      "challengeEn": "Training staff need to verify payment, course access and certificate eligibility. Evidence of progress varies from session attendance to completed lessons and submitted assignments.",
+      "solution": "ربطنا طلب الشراء بسجل التسجيل، ليظهر البرنامج للمتدرّب في حسابه بعد تأكيد الدفع. يعتمد الموقع وتطبيق أندرويد على واجهة برمجية مشتركة تعرض تقدّم المتدرّب ونتائج تقييماته. ويتيح استوديو ومضات للفريق إعداد البرامج والمحاكاة ومراجعتها قبل النشر. تفصل المنصة بيانات كل جهة تدريبية عن بيانات الجهات الأخرى، وتخصّص لوحات لإدارة المنصة والجهة والمدرّب.",
+      "solutionEn": "Smart Agency linked purchases to enrollment so learners gain access after payment confirmation. The website and Android app share progress and assessment results through one API. Wamadat Studio lets teams prepare and review programs and simulations. Each provider’s data is kept separate, with dedicated dashboards for administrators, providers and instructors.",
+      "features": [
+        "تصفّح البرامج والمختبرات والمبادرات والملتقيات والبحث فيها حسب التصنيف.",
+        "إعداد البرامج وسيناريوهات المحاكاة في الاستوديو ومراجعة المسودات قبل نشرها.",
+        "حجز المقاعد من سلة الشراء وتطبيق قسائم الخصم وإتمام الطلب كضيف أو بحساب.",
+        "رفع إيصال التحويل البنكي ومراجعته من لوحة الإدارة قبل اعتماد السداد.",
+        "إدارة الطلبات والمدفوعات والفواتير وإرسال تأكيد الشراء بالبريد الإلكتروني.",
+        "متابعة الدروس المرئية والصوتية وملفات PDF وتدوين الملاحظات وطرح الأسئلة.",
+        "حفظ إجابات الاختبارات المؤقتة ومتابعة المحاولات والنتائج.",
+        "تسليم الواجبات بالنصوص والروابط والملفات والتسجيلات الصوتية ومراجعة التقييم.",
+        "تسجيل حضور المتدرّبين بمسح رمز QR وإتاحة تصحيح سجلات الحضور للمخوّلين.",
+        "طلب الشهادات وتنزيلها والتحقق من صحتها عبر صفحة عامة.",
+        "عرض تقارير الإيرادات وتحليلات التعلّم من لوحة الإدارة.",
+        "إدارة الجهات التدريبية وخطط الاشتراك وتحديد صلاحيات المستخدمين حسب أدوارهم."
+      ],
+      "featuresEn": [
+        "Browse programs, labs, initiatives and events by category.",
+        "Design courses and simulation scenarios in the studio and review drafts before publishing.",
+        "Book seats, apply vouchers and check out as a guest or registered learner.",
+        "Upload bank transfer receipts for staff review before payment approval.",
+        "Manage orders, payments and invoices and email purchase confirmations.",
+        "Study video, audio and PDF materials, take notes and ask questions.",
+        "Save answers during timed tests and review attempts and results.",
+        "Submit text, links, files or audio assignments and review feedback.",
+        "Scan QR codes for attendance and let authorized staff correct records.",
+        "Request and download certificates and verify them publicly.",
+        "Review revenue reports and learning analytics.",
+        "Manage providers, subscription plans and role-based permissions."
+      ],
+      "results": [
+        {
+          "label": "تفعيل التسجيل بعد السداد",
+          "value": "يمنح تأكيد الدفع المتدرّب حق الوصول إلى البرنامج، ويمكن لفريق الإدارة تتبّع الطلب وفاتورته.",
+          "labelEn": "Access after payment",
+          "valueEn": "Payment confirmation unlocks the program and lets staff trace the order and invoice."
+        },
+        {
+          "label": "استكمال التعلّم بين الأجهزة",
+          "value": "يستطيع المتدرّب فتح برنامجه على الجوال والرجوع إلى تقدّمه المحفوظ في حسابه.",
+          "labelEn": "Cross-device learning",
+          "valueEn": "Learners can open their program on mobile and resume from the progress saved to their account."
+        },
+        {
+          "label": "متابعة التقييم من الطرفين",
+          "value": "يراجع المدرّب تسليمات الواجبات، ويطّلع المتدرّب على الدرجة وملاحظات المدرّب في سياق الواجب نفسه.",
+          "labelEn": "Assessment feedback",
+          "valueEn": "Instructors review submissions and learners see grades and comments on the same assignment."
+        },
+        {
+          "label": "التحقق من الشهادات",
+          "value": "تستطيع الجهة المستلمة التحقق من الشهادة برقمها أو رمزها عبر صفحة عامة.",
+          "labelEn": "Certificate checks",
+          "valueEn": "Recipients can verify a certificate publicly using its number or code."
+        },
+        {
+          "label": "فصل بيانات الجهات التدريبية",
+          "value": "تدير كل جهة برامجها وتسجيلاتها ضمن نطاق مستقل، مع إدارة مركزية للجهات وخططها.",
+          "labelEn": "Provider isolation",
+          "valueEn": "Each provider manages separate courses and enrollments while platform staff oversee providers and plans."
+        }
+      ],
+      "stats": [
+        {
+          "label": "أنواع العروض التدريبية",
+          "value": "4",
+          "description": "برامج تدريبية ومختبرات تدريبية ومبادرات مجتمعية وملتقيات.",
+          "labelEn": "Training formats",
+          "valueEn": "4",
+          "descriptionEn": "Programs, training labs, community initiatives and events."
+        },
+        {
+          "label": "أنواع أسئلة الاختبارات",
+          "value": "9",
+          "description": "اختيار مفرد ومتعدد، وصواب وخطأ، وإجابة قصيرة، ومقال، ومطابقة، وترتيب، ورفع ملف، وتسجيل صوتي.",
+          "labelEn": "Question types",
+          "valueEn": "9",
+          "descriptionEn": "Single choice, multiple choice, true or false, short answer, essay, matching, ordering, file upload and audio recording."
+        },
+        {
+          "label": "لوحات الإدارة في المنصة الأساسية",
+          "value": "3",
+          "description": "لوحة الإدارة المركزية ولوحة الجهة التدريبية ولوحة المدرّب.",
+          "labelEn": "Management dashboards",
+          "valueEn": "3",
+          "descriptionEn": "Platform administration, training provider and instructor."
+        }
+      ],
+      "seo": {
+        "metaTitle": "ومضات للتدريب والتطوير | سمارت إيجنسي",
+        "metaTitleEn": "Wamadat – Training and Development | Smart Agency",
+        "metaDescription": "استكشف كيف ربطت سمارت إيجنسي حجز برامج ومضات بالتعلّم عبر الجوال وتسجيل الحضور وتقييم الواجبات والتحقق من الشهادات.",
+        "metaDescriptionEn": "See how Smart Agency linked Wamadat bookings to mobile learning, QR attendance, assignment feedback and public certificate verification.",
+        "keywords": [
+          "منصة ومضات",
+          "إدارة التدريب",
+          "التعليم الإلكتروني",
+          "حجز البرامج التدريبية",
+          "تطبيق المتدرّبين",
+          "استوديو المحاكاة",
+          "الاختبارات الإلكترونية",
+          "التحقق من الشهادات"
+        ],
+        "keywordsEn": [
+          "Wamadat platform",
+          "training management",
+          "online learning",
+          "course booking",
+          "learner app",
+          "simulation studio",
+          "online assessments",
+          "certificate verification"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "gatevia",
+    "existingSlug": null,
+    "technologyNames": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "NestJS",
+      "Node.js",
+      "PostgreSQL",
+      "Redis",
+      "Docker"
+    ],
+    "categoryLabels": [
+      "مواقع إلكترونية"
+    ],
+    "projectUrl": "https://gatevia.smartagency-ye.com/ar-sa",
+    "year": "2026",
+    "names": [
+      "GATEVIA"
+    ],
+    "content": {
+      "title": "GATEVIA لدخول السوق السعودي",
+      "titleEn": "GATEVIA — Saudi Market Entry",
+      "summary": "تحدّد الشركة أهدافها من دخول السوق السعودي عبر استبيان، ويتابع المستشار طلبها مع معرفة مصدره وسجل التواصل السابق.",
+      "summaryEn": "Companies outline their Saudi market entry goals in a questionnaire. Consultants review the inquiry source and contact history before following up.",
+      "industry": "استشارات الأعمال ودخول الأسواق",
+      "industryEn": "Business consulting and market entry",
+      "challenge": "تختلف احتياجات شركة تدرس دخول السوق السعودي عن احتياجات شركة تبحث عن شريك محلي أو تخطط للتوسع. ويحتاج فريق الاستشارات إلى معرفة هدف كل شركة وقطاعها والموعد المستهدف، ثم تحديد من يتولى المتابعة وما دار في التواصل السابق.",
+      "challengeEn": "A company exploring Saudi Arabia for the first time has different needs from one seeking a local partner or planning expansion. Consultants need the sector, goals, timeline, contact history and a clear owner for each inquiry.",
+      "solution": "نظّمنا الخدمات في ثلاثة محاور تشمل دخول السوق والتنفيذ والنمو، وأتحنا للزائر استكشاف القطاعات وتقديم طلب استشارة أو تعبئة استبيان مفصّل. يجمع النظام إجابات الشركة وبيانات التواصل ومصدر الطلب في سجل واحد. ومن لوحة الإدارة، يستطيع الفريق إسناد الطلب وتحديث حالته وتدوين الملاحظات، بينما يدير المحررون صفحات الموقع وترجماتها وصورها.",
+      "solutionEn": "Smart Agency grouped services around market entry, execution and growth. Visitors can explore sectors, request a consultation or complete a detailed assessment. Each record brings together answers, contact information and referral details. Staff assign leads, update status and add notes while editors manage pages, translations and images.",
+      "features": [
+        "تصفّح الخدمات والقطاعات ودراسات الحالة والمقالات بالعربية والإنجليزية.",
+        "نماذج مستقلة للتواصل وطلب الاستشارة وتقييم احتياجات دخول السوق السعودي.",
+        "استبيان متعدد الخطوات يتيح للشركة مراجعة بياناتها وأهدافها واحتياجاتها قبل الإرسال.",
+        "البحث عن العملاء المحتملين بالاسم أو الشركة أو البريد أو الهاتف، وتصفية الطلبات حسب الحالة.",
+        "تنبيه الفريق إلى الطلبات المحتمل تكرارها عند تطابق البريد الإلكتروني أو رقم الهاتف.",
+        "إسناد الطلبات إلى أعضاء الفريق وتحديث حالتها وإضافة ملاحظات داخلية مع سجل زمني للنشاط.",
+        "عرض صفحة الوصول والموقع المُحيل وبيانات الحملة التسويقية ضمن تفاصيل الطلب.",
+        "تحرير أقسام الصفحات وترجماتها وحفظ المسودات ونشر المحتوى وأرشفته.",
+        "التحقق من تسجيل موافقة العميل قبل نشر رأيه واشتراط توثيق مؤشرات الثقة قبل عرضها.",
+        "مكتبة وسائط تعرض مواضع استخدام الملفات وتولّد نسخًا من الصور بأحجام وصيغ مختلفة.",
+        "إدارة عناوين الصفحات وأوصافها وروابط إعادة التوجيه وتوليد خريطة الموقع لكل لغة نشطة.",
+        "تخصيص صلاحيات الإدارة حسب الدور وتسجيل عمليات النشر والتغييرات على طلبات العملاء."
+      ],
+      "featuresEn": [
+        "Browse services, sectors, case studies and articles in Arabic and English.",
+        "Use dedicated forms for contact, consultations and market entry assessments.",
+        "Review company details, goals and requirements before submitting a multi-step questionnaire.",
+        "Search leads by name, company, email or phone and filter by status.",
+        "Flag potential duplicates by matching email addresses or phone numbers.",
+        "Assign leads, update status and keep internal notes on an activity timeline.",
+        "View landing pages, referrers and campaign details on each inquiry.",
+        "Edit page sections and translations, save drafts, publish and archive content.",
+        "Require recorded consent for testimonials and supporting evidence for trust indicators.",
+        "Track media usage and generate image variants in multiple sizes and formats.",
+        "Manage page titles, descriptions and redirects and generate sitemaps per active language.",
+        "Control access by role and log publishing activity and lead changes."
+      ],
+      "results": [
+        {
+          "label": "اختيار الخدمة المناسبة",
+          "value": "يستطيع الزائر استكشاف الخدمات بحسب مرحلة مشروعه والاطلاع على القطاعات ودراسات الحالة قبل طلب الاستشارة.",
+          "labelEn": "Service selection",
+          "valueEn": "Visitors explore services by business stage and review sectors and case studies before requesting advice."
+        },
+        {
+          "label": "الاستعداد للمحادثة الأولى",
+          "value": "يستطيع المستشار مراجعة وجود الشركة الحالي في المملكة وأهدافها واحتياجاتها والجدول الزمني الذي حددته قبل التواصل معها.",
+          "labelEn": "First conversation",
+          "valueEn": "Consultants can review the company’s Saudi presence, goals, requirements and timeline before reaching out."
+        },
+        {
+          "label": "استمرارية المتابعة",
+          "value": "عند انتقال الطلب إلى زميل آخر، يجد المسؤول الجديد الملاحظات السابقة وتغييرات الحالة وسجل الإسناد في صفحة الطلب.",
+          "labelEn": "Lead handover",
+          "valueEn": "The next owner sees previous notes, status changes and assignments in the same record."
+        },
+        {
+          "label": "معرفة مصدر الطلب",
+          "value": "يمكن للفريق ربط الطلب بصفحة وصول الزائر والحملة التي أحالته عند توفر بيانات التتبع.",
+          "labelEn": "Attribution",
+          "valueEn": "Staff can connect inquiries to landing pages and referring campaigns when tracking data is available."
+        },
+        {
+          "label": "اتساق المحتوى بين اللغات",
+          "value": "يتحقق النظام قبل نشر الخدمة من اكتمال حقول الترجمة المطلوبة وتوفر تصنيف منشور باللغات نفسها.",
+          "labelEn": "Language consistency",
+          "valueEn": "Before publication, the system checks required translations and verifies that the category is published in the same languages."
+        }
+      ],
+      "stats": [
+        {
+          "label": "اللغات الأساسية",
+          "value": "2",
+          "description": "العربية والإنجليزية في الموقع ولوحة الإدارة، مع ضبط اتجاه العرض لكل لغة.",
+          "labelEn": "Core languages",
+          "valueEn": "2",
+          "descriptionEn": "Arabic and English with matching text direction on the site and dashboard."
+        },
+        {
+          "label": "نماذج استقبال الطلبات",
+          "value": "3",
+          "description": "التواصل وطلب الاستشارة وتقييم احتياجات دخول السوق.",
+          "labelEn": "Inquiry forms",
+          "valueEn": "3",
+          "descriptionEn": "Contact, consultation request and market entry needs assessment."
+        }
+      ],
+      "seo": {
+        "metaTitle": "GATEVIA لاستشارات دخول السوق السعودي | سمارت إيجنسي",
+        "metaTitleEn": "GATEVIA – Saudi Market Entry Consulting | Smart Agency",
+        "metaDescription": "دراسة مشروع GATEVIA من سمارت إيجنسي لربط موقع استشاري ثنائي اللغة بتقييم احتياجات الشركات وتوزيع طلبات الاستشارة وتتبع مصادرها.",
+        "metaDescriptionEn": "Explore how Smart Agency connected GATEVIA’s bilingual consulting site to business needs assessments, lead assignment and campaign attribution.",
+        "keywords": [
+          "GATEVIA",
+          "دخول السوق السعودي",
+          "استشارات الأعمال",
+          "تأسيس الشركات في السعودية",
+          "تقييم احتياجات الشركات",
+          "إدارة طلبات الاستشارة",
+          "إدارة العملاء المحتملين",
+          "إدارة المحتوى متعدد اللغات",
+          "Smart Agency"
+        ],
+        "keywordsEn": [
+          "GATEVIA",
+          "Saudi market entry",
+          "business consulting",
+          "company formation in Saudi Arabia",
+          "business needs assessment",
+          "consultation requests",
+          "lead management",
+          "multilingual content management",
+          "Smart Agency"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "nirab-clean",
+    "existingSlug": null,
+    "technologyNames": [
+      "Flutter",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Redis",
+      "SQLite",
+      "Docker"
+    ],
+    "categoryLabels": [
+      "مواقع إلكترونية",
+      "تطبيقات الجوال",
+      "متاجر إلكترونية"
+    ],
+    "projectUrl": "",
+    "year": "2026",
+    "names": [
+      "نيراب كلين",
+      "NIRAB Clean"
+    ],
+    "content": {
+      "title": "نيراب كلين لخدمات التنظيف",
+      "titleEn": "NIRAB Clean — Cleaning Services",
+      "summary": "يحجز العميل زيارة واحدة أو زيارات متكررة حسب تغطية الفرع وسعته. يوثّق الفني العمل بالصور ويتابع الفرع التحصيل النقدي.",
+      "summaryEn": "Customers book one-time or recurring visits based on branch coverage and availability. Technicians document work with photos, and branches track cash payments.",
+      "industry": "خدمات تنظيف المنازل والمنشآت والمفروشات",
+      "industryEn": "Residential, commercial and upholstery cleaning",
+      "challenge": "قد يختار العميل عدة خدمات لعنوان واحد، ولكل خدمة مدة ومتطلبات مختلفة. يحتاج الفرع إلى التحقق من التغطية والقدرة على تنفيذ الزيارة قبل تأكيد الموعد، ثم متابعة ما أُنجز وما حُصّل من العميل، خصوصًا عند تكرار الزيارات.",
+      "challengeEn": "Several services at one address can require different amounts of time and equipment. Branches need to check coverage and capacity before confirming a visit, then reconcile completed work and payments for each appointment in a recurring booking.",
+      "solution": "يجمع النظام طلبات الموقع وتطبيق العميل في سجل حجوزات تتعامل معه الإدارة والفروع والفنيون كلٌّ بحسب صلاحياته. يطابق النظام العنوان مع نطاقات الخدمة ويحسب المواعيد المتاحة وفق دوام الفرع وسعته ومدة العمل. وللخدمات التي يتوقف سعرها على طبيعة المكان، يستطيع العميل حجز معاينة. يوثّق الفني الزيارة من تطبيقه، ويُراجع الفرع حالة التنفيذ والتحصيل من لوحة المتابعة.",
+      "solutionEn": "Smart Agency connected the website and customer app to a shared booking record with role-based access for managers, branches and technicians. Available slots reflect address coverage, working hours, capacity and job duration. Customers can book an inspection when prices depend on the property. Technicians document visits in their app and branches review work and payments.",
+      "features": [
+        "تصفّح خدمات التنظيف واختيار تفاصيل كل خدمة وتعديل الكميات في السلة.",
+        "حفظ عناوين الخدمة والتحقق من تغطية الفروع لكل عنوان.",
+        "حجز معاينة مجانية لتقدير تكلفة التنظيف بحسب نوع العقار.",
+        "اختيار موعد لزيارة واحدة أو جدولة زيارات متكررة.",
+        "إدارة نطاق التغطية والخدمات وساعات العمل والطاقة الاستيعابية لكل فرع.",
+        "متابعة حالة الحجز وعرض موقع الفني في الطريق عند توفر بيانات موقع حديثة.",
+        "توثيق الزيارة بصور قبل التنظيف وبعده والتحقق من رمز الإتمام عند اشتراطه.",
+        "استعراض تفاصيل المبالغ وحالة الدفع وتنزيل الفواتير الصادرة.",
+        "تسجيل التحصيل النقدي ومراجعة عهد الفنيين وعمليات تسليم النقد.",
+        "تقديم شكوى مرتبطة بحجز مع إرفاق الصور أو المستندات ومتابعة حالتها.",
+        "تصفية تقارير الحجوزات والتحصيل حسب الفرع والفترة وصلاحيات المستخدم."
+      ],
+      "featuresEn": [
+        "Browse cleaning options, specify service details and change quantities in the cart.",
+        "Save service addresses and check branch coverage for each one.",
+        "Book a free inspection to estimate cleaning costs by property type.",
+        "Choose a single appointment or schedule recurring visits.",
+        "Configure coverage, services, working hours and capacity for each branch.",
+        "Track booking status and see the technician en route when recent location data is available.",
+        "Document visits with before-and-after photos and verify a completion code when required.",
+        "Review charges and payment status and download issued invoices.",
+        "Record cash collections and reconcile technician balances and handovers.",
+        "File and track booking complaints with photos or documents.",
+        "Filter booking and cash collection reports by branch, period and access rights."
+      ],
+      "results": [
+        {
+          "label": "مواعيد تراعي قدرة الفرع",
+          "value": "يرى العميل المواعيد التي تناسب عنوانه والخدمات المطلوبة بعد التحقق من ساعات العمل والحجوزات القائمة.",
+          "labelEn": "Available slots",
+          "valueEn": "Customers see times that fit their address and requested services after working hours and existing bookings are checked."
+        },
+        {
+          "label": "متابعة كل زيارة على حدة",
+          "value": "يستطيع العميل مراجعة موعد كل زيارة وحالتها ضمن الحجز المتكرر، ويستطيع الفرع الرجوع إلى سجل تنفيذها.",
+          "labelEn": "Individual visits",
+          "valueEn": "Customers can review the date and status of each recurring visit. Branches retain a record of the work."
+        },
+        {
+          "label": "توثيق جودة الخدمة",
+          "value": "تتيح صور ما قبل التنظيف وما بعده وسجل الحالة للفرع مراجعة ما نُفّذ عند ورود شكوى مرتبطة بالحجز.",
+          "labelEn": "Quality review",
+          "valueEn": "Branches can consult before-and-after photos and status history when investigating a complaint."
+        },
+        {
+          "label": "تتبّع المبالغ المحصّلة",
+          "value": "يستطيع مسؤول الفرع مطابقة المبالغ المسجّلة على الحجوزات مع ما سلّمه الفني وتحديد الرصيد المتبقي في عهدته.",
+          "labelEn": "Cash reconciliation",
+          "valueEn": "Branch managers can match recorded collections to cash handed over and identify the balance each technician holds."
+        }
+      ],
+      "stats": [
+        {
+          "label": "تطبيقات الجوال",
+          "value": "3",
+          "description": "تطبيق للعميل، وآخر لمدير الفرع، وثالث للفني.",
+          "labelEn": "Mobile apps",
+          "valueEn": "3",
+          "descriptionEn": "Separate apps for customers, branch managers and technicians."
+        },
+        {
+          "label": "أنماط تكرار الزيارات",
+          "value": "3",
+          "description": "زيارات يومية، أو أيام محددة من كل أسبوع، أو مواعيد يختارها العميل لكل زيارة.",
+          "labelEn": "Repeat schedules",
+          "valueEn": "3",
+          "descriptionEn": "Daily, selected weekdays or individually chosen dates."
+        },
+        {
+          "label": "لغات واجهة العميل",
+          "value": "2",
+          "description": "العربية والإنجليزية على الموقع وتطبيق العميل.",
+          "labelEn": "Customer languages",
+          "valueEn": "2",
+          "descriptionEn": "Arabic and English on the website and customer app."
+        }
+      ],
+      "seo": {
+        "metaTitle": "نيراب كلين لحجز خدمات التنظيف | سمارت إيجنسي",
+        "metaTitleEn": "NIRAB Clean – Cleaning Service Booking | Smart Agency",
+        "metaDescription": "كيف ربطت سمارت إيجنسي حجوزات نيراب كلين بتغطية الفروع وجدولة الزيارات المتكررة وتوثيق عمل الفنيين ومراجعة التحصيل النقدي.",
+        "metaDescriptionEn": "See how Smart Agency built NIRAB Clean to match bookings to branch coverage, schedule recurring visits and reconcile technicians’ cash collections.",
+        "keywords": [
+          "نيراب كلين",
+          "NIRAB Clean",
+          "حجز خدمات التنظيف",
+          "تطبيق تنظيف المنازل",
+          "تنظيف المنشآت",
+          "إدارة الفروع",
+          "جدولة الزيارات المتكررة",
+          "إدارة الفنيين",
+          "التحصيل النقدي"
+        ],
+        "keywordsEn": [
+          "cleaning service platform",
+          "NIRAB Clean",
+          "cleaning bookings",
+          "home cleaning app",
+          "commercial cleaning",
+          "branch management",
+          "recurring visits",
+          "technician management",
+          "cash collection"
+        ]
+      }
+    }
+  }
+]

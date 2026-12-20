@@ -82,8 +82,9 @@ export default function ProjectsList() {
     {
       key: 'title',
       header: 'المشروع',
+      className: 'w-[34%] min-w-[16rem] whitespace-normal',
       cell: (project) => (
-        <div className="flex items-center gap-3">
+        <div className="grid w-full min-w-0 grid-cols-[3rem_minmax(0,1fr)] items-center gap-3">
           {project.images.cover ? (
             <img
               src={project.images.cover}
@@ -95,9 +96,13 @@ export default function ProjectsList() {
               <Globe className="h-5 w-5 text-slate-500" />
             </div>
           )}
-          <div>
-            <p className="font-medium">{project.title}</p>
-            <p className="text-sm text-slate-500 mb-1">{project.slug}</p>
+          <div className="min-w-0">
+            <p dir="auto" className="whitespace-normal text-right font-medium [overflow-wrap:anywhere]">
+              {project.title}
+            </p>
+            <p dir="ltr" className="mb-1 whitespace-normal text-right text-sm text-slate-500 [overflow-wrap:anywhere]">
+              {project.slug}
+            </p>
             <TranslationStatus missingFields={getProjectTranslationStatus(project).missingFields} />
           </div>
         </div>
@@ -106,6 +111,7 @@ export default function ProjectsList() {
     {
       key: 'category',
       header: 'التصنيف',
+      className: 'w-[17%] min-w-[8.5rem] whitespace-normal',
       cell: (project) => {
         const labels = Array.isArray(project.categoryIds)
           ? project.categoryIds
@@ -113,10 +119,10 @@ export default function ProjectsList() {
               .filter(Boolean) as string[]
           : [];
         return (
-          <div className="flex flex-wrap gap-1">
+          <div className="flex min-w-0 flex-wrap gap-1">
             {labels.length > 0 ? (
               labels.map((label, idx) => (
-                <Badge key={idx} variant="outline" className="border-slate-600 text-slate-300">
+                <Badge key={idx} variant="outline" className="max-w-full whitespace-normal border-slate-600 text-slate-300 [overflow-wrap:anywhere]">
                   {label}
                 </Badge>
               ))
